@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07090d">
+  <link rel="icon" type="image/png" href="assets/maestro-mark.png">
+  <title>Maestro Business | Financial Business Growth</title>
+  <meta name="description" content="A Maestro Business desenvolve estratégias, operações comerciais e tecnologias para acelerar o crescimento de empresas do ecossistema financeiro. Business Development, Advisory e Technology.">
+  <link rel="canonical" href="https://maestrobusiness.com.br/financialbusiness/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maestro Business">
+  <meta property="og:title" content="Maestro Business | Financial Business Growth">
+  <meta property="og:description" content="Estratégia, desenvolvimento de negócios e tecnologia para empresas do ecossistema financeiro crescerem.">
+  <meta property="og:url" content="https://maestrobusiness.com.br/financialbusiness/">
+  <meta property="og:image" content="https://maestrobusiness.com.br/financialbusiness/assets/maestro-logo-oficial.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Maestro Business","slogan":"Financial Business Growth","url":"https://maestrobusiness.com.br/financialbusiness/","description":"Desenvolvimento de negócios, advisory comercial e tecnologia para empresas do ecossistema financeiro.","areaServed":"BR","knowsAbout":["Business Development","Revenue Operations","Sales Enablement","Commercial Advisory","Strategic Partnerships"]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07090d;--navy:#0a1220;--panel:#0d131d;--panel-2:#111a28;--ink:#f2efe6;--muted:#9da3ad;--dim:#6d7480;--gold:#c9a54a;--gold-hi:#e9d08c;--gold-soft:rgba(201,165,74,.12);--line:rgba(233,208,140,.18);--hair:rgba(255,255,255,.07);--sans:"DM Sans",system-ui,-apple-system,sans-serif;--display:"Manrope",system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}img{max-width:100%;display:block}
+    .shell{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+    .skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--gold-hi);color:#151006;padding:10px 14px}.skip:focus{top:16px}
+    :focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px;border-radius:6px}
+    .g{color:var(--gold-hi)}
+    .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+    .eyebrow::before{content:"";width:24px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.1;margin:0;font-weight:700}
+    h2{font-size:clamp(30px,4.2vw,50px)}
+    .lead{color:var(--muted);font-size:clamp(16px,1.4vw,18.5px);max-width:640px;margin:0}
+    section{padding:clamp(88px,11vw,144px) 0;position:relative}
+    .alt{background:linear-gradient(180deg,var(--bg),var(--navy) 18%,var(--navy) 82%,var(--bg))}
+    .head{display:grid;gap:20px;margin-bottom:clamp(40px,6vw,64px);max-width:780px}
+    .tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--gold-hi)}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;transition:transform .35s var(--ease),background .3s,border-color .3s,box-shadow .35s}
+    .btn-primary{background:var(--gold);color:#120e05;box-shadow:0 10px 36px -16px rgba(201,165,74,.7)}
+    .btn-primary:hover{background:var(--gold-hi);transform:translateY(-2px)}
+    .btn-ghost{border-color:var(--line)}.btn-ghost:hover{border-color:var(--gold);background:var(--gold-soft)}
+    .btn .arr{transition:transform .35s var(--ease)}.btn:hover .arr{transform:translateX(3px)}
+
+    /* header */
+    #progress{position:fixed;top:0;left:0;height:2px;background:var(--gold);z-index:60;width:0}
+    header{position:fixed;inset:0 0 auto;z-index:40;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+    header.scrolled{background:rgba(7,9,13,.82);backdrop-filter:blur(14px);border-color:var(--hair)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;line-height:1.15}
+    .brand img{width:38px;height:34px;object-fit:contain}
+    .brand b{font-family:var(--display);font-weight:800;letter-spacing:.16em;font-size:13.5px;display:block}
+    .brand small{font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+    .nav-links{display:flex;gap:2px}
+    .nav-links a{padding:8px 12px;border-radius:999px;font-size:14px;color:var(--muted);transition:color .25s,background .25s}
+    .nav-links a:hover,.nav-links a.active{color:var(--ink);background:rgba(255,255,255,.05)}
+    .nav>.btn{padding:11px 18px;font-size:14px}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:44px;height:44px}
+    @media(max-width:1060px){.nav-links{position:fixed;inset:74px 0 auto;flex-direction:column;padding:12px 16px 20px;background:rgba(7,9,13,.98);border-bottom:1px solid var(--hair);transform:translateY(-140%);transition:transform .45s var(--ease)}.nav-links.open{transform:none}.nav-links a{padding:14px 12px;font-size:16px}.menu-btn{display:grid;place-items:center}.nav>.btn{display:none}}
+
+    /* hero */
+    .hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 72px;overflow:hidden}
+    .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 600px at 78% 30%,rgba(26,44,78,.55),transparent 70%),radial-gradient(500px 400px at 80% 35%,rgba(201,165,74,.08),transparent 70%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center;position:relative}
+    .id{display:flex;flex-direction:column;gap:4px;margin-bottom:28px}
+    .id b{font-family:var(--display);letter-spacing:.32em;font-size:13px}
+    .id span{font-size:12px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+    .hero h1{font-size:clamp(38px,5.6vw,72px);font-weight:800;margin-bottom:26px}
+    .hero .lead + .lead{margin-top:14px;font-size:16px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+    .hero-foot{margin-top:44px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--dim);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+    .hero-foot span::before{content:"◆";color:var(--gold);font-size:8px;margin-right:10px;vertical-align:2px}
+    .orbit{position:relative;aspect-ratio:1;width:100%;max-width:500px;margin-inline:auto;perspective:900px}
+    .orbit svg.flows{position:absolute;inset:0;width:100%;height:100%}
+    .flows circle{fill:none;stroke:rgba(233,208,140,.13)}
+    .flows .dash{stroke:var(--gold);stroke-width:1.2;fill:none;stroke-dasharray:3 9;opacity:.55;animation:dash 14s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-240}}
+    .orbit-logo{position:absolute;inset:29%;display:grid;place-items:center;transition:transform .5s var(--ease);transform:rotateX(var(--rx,0)) rotateY(var(--ry,0))}
+    .orbit-logo img{width:100%;filter:drop-shadow(0 26px 50px rgba(201,165,74,.28));animation:float 8s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-10px)}}
+    .orbit-node{position:absolute;transform:translate(-50%,-50%);font-size:12px;font-weight:600;letter-spacing:.02em;padding:6px 12px;border-radius:999px;background:rgba(10,18,32,.9);border:1px solid var(--hair);white-space:nowrap;color:var(--muted);transition:color .4s,border-color .4s}
+    .orbit-node.hot{color:var(--gold-hi);border-color:var(--line)}
+    @media(max-width:920px){.hero-grid{grid-template-columns:1fr}.orbit{max-width:340px;order:-1}.hero{padding-top:96px}}
+
+    /* problem */
+    .problems{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--hair)}
+    .prob{padding:34px 26px 36px 0;border-right:1px solid var(--hair);margin-right:26px}
+    .prob:last-child{border-right:0;margin-right:0}
+    .prob .n{font-family:var(--display);color:var(--gold);font-size:13px;letter-spacing:.14em}
+    .prob h3{font-size:20px;margin:16px 0 10px}
+    .prob p{color:var(--muted);margin:0;font-size:15px}
+    .closing{margin-top:56px;padding:30px 34px;border-left:2px solid var(--gold);background:var(--gold-soft);border-radius:0 16px 16px 0;font-family:var(--display);font-size:clamp(19px,2.1vw,25px);font-weight:600;max-width:880px;line-height:1.35}
+    @media(max-width:980px){.problems{grid-template-columns:1fr 1fr}.prob:nth-child(2){border-right:0;margin-right:0}.prob{border-bottom:1px solid var(--hair)}}
+    @media(max-width:600px){.problems{grid-template-columns:1fr}.prob{border-right:0;margin-right:0;padding-right:0}}
+
+    /* journey */
+    .track{position:relative;display:grid;grid-template-columns:repeat(6,1fr);margin-bottom:28px}
+    .track::before,.track-fill{content:"";position:absolute;top:21px;left:calc(100%/12);right:calc(100%/12);height:2px;background:var(--hair)}
+    .track-fill{background:var(--gold);right:auto;width:0;transition:width .7s var(--ease)}
+    .node{position:relative;background:none;border:0;padding:0 4px;display:grid;justify-items:center;gap:12px;text-align:center}
+    .node i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:var(--display);font-weight:700;font-size:14px;background:var(--bg);border:1px solid var(--line);color:var(--muted);transition:all .4s var(--ease);position:relative;z-index:1}
+    .node span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);transition:color .3s;line-height:1.35}
+    .node.done i{border-color:var(--gold);color:var(--gold-hi)}
+    .node[aria-selected="true"] i{background:var(--gold);color:#120e05;border-color:var(--gold);box-shadow:0 0 0 6px var(--gold-soft)}
+    .node[aria-selected="true"] span{color:var(--ink)}
+    .stage{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel)}
+    .stage-main{padding:clamp(26px,4vw,48px)}
+    .stage-main h3{font-size:clamp(26px,3vw,36px);margin:14px 0 6px}
+    .stage-main .sub{font-family:var(--display);color:var(--gold-hi);font-weight:600;margin:0 0 16px}
+    .stage-main p{color:var(--muted);margin:0}
+    .obj{margin-top:26px;padding-top:22px;border-top:1px solid var(--hair)}
+    .obj small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+    .obj p{color:var(--ink);margin-top:6px}
+    .stage-side{padding:clamp(26px,4vw,48px);background:var(--panel-2);border-left:1px solid var(--hair)}
+    .stage-side small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+    .acts{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+    .acts li{font-size:14.5px;padding-left:16px;position:relative;opacity:0;transform:translateY(6px);animation:in .5s var(--ease) forwards}
+    .acts li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:1px;background:var(--gold)}
+    @keyframes in{to{opacity:1;transform:none}}
+    .stage-nav{display:flex;justify-content:space-between;align-items:center;margin-top:20px;color:var(--dim);font-size:14px}
+    .stage-nav div{display:flex;gap:8px}
+    .round{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;transition:all .3s}
+    .round:hover{border-color:var(--gold);background:var(--gold-soft)}
+    .swap{transition:opacity .25s,transform .35s var(--ease)}.swap.out{opacity:0;transform:translateY(8px)}
+    @media(max-width:860px){.stage{grid-template-columns:1fr}.stage-side{border-left:0;border-top:1px solid var(--hair)}.node span{display:none}.acts{grid-template-columns:1fr}}
+
+    /* advisory */
+    .adv{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+    .adv-card{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--panel)}
+    .adv-card h3{font-size:24px;margin:12px 0 10px}
+    .adv-card p{color:var(--muted);margin:0}
+    .phases{display:grid;gap:0;counter-reset:p}
+    .phase{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--hair)}
+    .phase:first-child{padding-top:0}
+    .phase b{font-family:var(--display);font-size:13px;color:var(--gold);letter-spacing:.12em;padding-top:4px}
+    .phase h4{margin:0 0 4px;font-family:var(--display);font-size:19px}
+    .phase p{margin:0;color:var(--muted);font-size:15px}
+    .timeline{margin-top:28px}
+    .tl-bar{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0 10px}
+    .tl-bar div{height:44px;border-radius:10px;display:flex;align-items:center;padding:0 14px;font-size:13px;font-weight:600}
+    .tl-bar div:first-child{background:var(--gold);color:#120e05}
+    .tl-bar div:last-child{background:transparent;border:1px dashed var(--line);color:var(--gold-hi)}
+    .tl-legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:13px;color:var(--muted)}
+    .note{font-size:13px;color:var(--dim);margin-top:16px}
+    @media(max-width:920px){.adv{grid-template-columns:1fr;gap:36px}}
+
+    /* OS */
+    .os{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:center}
+    .caps{display:grid;gap:6px}
+    .cap{display:grid;grid-template-columns:1fr auto;gap:4px 14px;text-align:left;background:none;border:1px solid transparent;border-radius:14px;padding:16px 18px;transition:all .3s}
+    .cap strong{font-family:var(--display);font-size:17px}
+    .cap p{grid-column:1/-1;margin:0;color:var(--muted);font-size:14.5px;max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+    .cap[aria-selected="true"]{border-color:var(--line);background:var(--panel)}
+    .cap[aria-selected="true"] p{max-height:80px}
+    .status{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--hair);color:var(--muted);align-self:center;white-space:nowrap}
+    .status.impl{border-color:var(--line);color:var(--gold-hi)}
+    .mock{position:relative;border:1px solid var(--line);border-radius:20px;background:#090e16;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+    .mock-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--hair);font-size:12px;color:var(--dim)}
+    .mock-bar i{width:9px;height:9px;border-radius:50%;background:#232b38}
+    .mock-bar em{margin-left:auto;font-style:normal;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:2px 8px;border-radius:999px}
+    .mock-body{display:grid;grid-template-columns:150px 1fr;min-height:330px}
+    .mock-side{border-right:1px solid var(--hair);padding:14px 10px;display:grid;gap:4px;align-content:start}
+    .mock-side span{font-size:12px;padding:8px 10px;border-radius:8px;color:var(--dim);transition:all .3s}
+    .mock-side span.on{background:var(--gold-soft);color:var(--gold-hi)}
+    .mock-main{padding:18px;display:grid;gap:12px;align-content:start}
+    .mock-title{font-family:var(--display);font-weight:700;font-size:15px}
+    .sk{height:10px;border-radius:6px;background:#18202d}
+    .mock-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .mock-grid div{border:1px solid var(--hair);border-radius:10px;padding:12px;display:grid;gap:8px}
+    .mock-chart{border:1px solid var(--hair);border-radius:10px;height:120px;padding:12px;display:flex;align-items:flex-end;gap:8px}
+    .mock-chart b{flex:1;background:linear-gradient(180deg,rgba(201,165,74,.55),rgba(201,165,74,.12));border-radius:4px 4px 0 0;transition:height .7s var(--ease)}
+    .mock-cap{font-size:12px;color:var(--dim);margin-top:12px}
+    @media(max-width:920px){.os{grid-template-columns:1fr}.mock-body{grid-template-columns:1fr}.mock-side{grid-template-columns:repeat(3,1fr);border-right:0;border-bottom:1px solid var(--hair)}.mock-side span{text-align:center;font-size:11px;padding:6px}}
+
+    /* competences */
+    .comps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .comp{border:1px solid var(--hair);border-radius:22px;padding:34px 30px;background:var(--panel);position:relative;overflow:hidden;transition:border-color .4s,transform .4s var(--ease)}
+    .comp::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(201,165,74,.1),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+    .comp:hover{border-color:var(--line);transform:translateY(-3px)}.comp:hover::before{opacity:1}
+    .comp small{color:var(--gold);font-size:12px;letter-spacing:.16em}
+    .comp h3{font-size:22px;letter-spacing:.04em;margin:18px 0 12px}
+    .comp p{color:var(--muted);margin:0}
+    .comps-foot{margin-top:28px;color:var(--muted);text-align:center}
+    @media(max-width:860px){.comps{grid-template-columns:1fr}}
+
+    /* kpis */
+    .dash{border:1px solid var(--line);border-radius:24px;background:var(--panel);padding:clamp(20px,3vw,34px)}
+    .dash-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+    .dash-top h3{font-size:18px}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .kpi{border:1px solid var(--hair);border-radius:14px;padding:18px;background:rgba(255,255,255,.015);transition:border-color .3s}
+    .kpi:hover{border-color:var(--line)}
+    .kpi b{font-family:var(--display);font-size:15.5px;display:block}
+    .kpi span{font-size:13px;color:var(--muted);display:block;margin-top:4px}
+    .kpi svg{width:100%;height:30px;margin-top:12px}
+    .kpi path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 1.4s var(--ease)}
+    .visible .kpi path{stroke-dashoffset:0}
+    .funnel{margin-top:22px;display:grid;gap:8px}
+    .frow{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;font-size:13px;color:var(--muted)}
+    .frow i{display:block;height:26px;border-radius:6px;background:linear-gradient(90deg,rgba(201,165,74,.55),rgba(201,165,74,.15));width:0;transition:width 1.2s var(--ease)}
+    @media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}.frow{grid-template-columns:110px 1fr}}
+
+    /* audience */
+    .aud{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--hair)}
+    .aud article{padding:34px 34px 34px 0;border-bottom:1px solid var(--hair)}
+    .aud article:nth-child(odd){border-right:1px solid var(--hair)}
+    .aud article:nth-child(even){padding-left:34px;padding-right:0}
+    .aud h3{font-size:22px;margin-bottom:10px}
+    .aud p{color:var(--muted);margin:0}
+    @media(max-width:760px){.aud{grid-template-columns:1fr}.aud article,.aud article:nth-child(even){padding:28px 0;border-right:0}}
+
+    /* about */
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+    .about p{color:var(--muted);margin:0 0 18px}
+    .quote{font-family:var(--display);font-size:clamp(21px,2.3vw,28px);line-height:1.35;font-weight:600;border-left:2px solid var(--gold);padding-left:24px;margin:0 0 28px}
+    .sign{margin-top:36px;display:grid;gap:4px}
+    .sign b{font-family:var(--display);letter-spacing:.3em;font-size:14px}
+    .sign span{color:var(--gold);font-size:13px;letter-spacing:.14em}
+    @media(max-width:860px){.about{grid-template-columns:1fr;gap:24px}}
+
+    /* contact */
+    .contact{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start}
+    .contact h2{font-size:clamp(30px,4vw,46px)}
+    .contact .lead{margin:22px 0 30px}
+    .form{border:1px solid var(--line);border-radius:24px;background:var(--panel);padding:clamp(22px,3.4vw,38px);display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:grid;gap:6px}.field.full{grid-column:1/-1}
+    .field label{font-size:13px;color:var(--muted)}
+    .field input,.field select{width:100%;background:#0a0f17;border:1px solid var(--hair);border-radius:12px;padding:13px 14px;transition:border-color .25s}
+    .field input:focus,.field select:focus{outline:0;border-color:var(--gold)}
+    .field input:user-invalid{border-color:#b5574b}
+    .form .btn{grid-column:1/-1;margin-top:6px}
+    .form-note{grid-column:1/-1;font-size:12.5px;color:var(--dim);margin:0}
+    @media(max-width:920px){.contact{grid-template-columns:1fr;gap:32px}}
+    @media(max-width:560px){.form{grid-template-columns:1fr}}
+
+    footer{padding:40px 0 52px;border-top:1px solid var(--hair);color:var(--dim);font-size:14px}
+    .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+    .foot nav{display:flex;flex-wrap:wrap;gap:18px}.foot nav a:hover{color:var(--gold-hi)}
+
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .reveal.visible{opacity:1;transform:none}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.acts li{opacity:1;transform:none}html{scroll-behavior:auto}.kpi path{stroke-dashoffset:0}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div id="progress"></div>
+
+  <header id="header">
+    <div class="shell nav">
+      <a href="#top" class="brand" aria-label="Maestro Business, início"><img src="assets/maestro-mark.png" alt=""><span><b>MAESTRO</b><small>Business</small></span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Principal">
+        <a href="#problema">Desafio</a>
+        <a href="#abordagem">Abordagem</a>
+        <a href="#advisory">Advisory</a>
+        <a href="#maestro-os">Maestro OS</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#para-quem">Para quem</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+      <a class="btn btn-primary" href="#diagnostico">Solicitar diagnóstico</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 01 HERO -->
+    <section class="hero" id="top">
+      <div class="shell hero-grid">
+        <div class="reveal">
+          <div class="id"><b>MAESTRO BUSINESS</b><span>Financial Business Growth</span></div>
+          <h1>Bons produtos não são suficientes. <span class="g">Grandes negócios precisam de crescimento.</span></h1>
+          <p class="lead">A Maestro Business desenvolve estratégias, operações comerciais e tecnologias para acelerar o crescimento de empresas do ecossistema financeiro.</p>
+          <p class="lead">Integramos Business Development, Advisory e inteligência comercial para transformar oportunidades em novas receitas.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#diagnostico">Solicitar diagnóstico estratégico <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="#abordagem">Conhecer nossa atuação</a>
+          </div>
+          <div class="hero-foot"><span>Business Development</span><span>Advisory</span><span>Technology</span></div>
+        </div>
+        <div class="orbit reveal" id="orbit" aria-hidden="true">
+          <svg class="flows" viewBox="0 0 400 400">
+            <circle cx="200" cy="200" r="168"/><circle cx="200" cy="200" r="118"/>
+            <path class="dash" d="M40 300 C 120 280, 150 210, 200 200 S 300 110, 372 92"/>
+            <path class="dash" d="M60 120 C 130 150, 160 190, 200 200 S 290 260, 350 320" style="animation-duration:18s"/>
+          </svg>
+          <div class="orbit-logo" id="orbitLogo"><img src="assets/maestro-logo-oficial.png" alt="Maestro"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 PROBLEMA -->
+    <section id="problema">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">O desafio</span>
+          <h2>Seu próximo ciclo de crescimento pode estar <span class="g">dentro da própria operação.</span></h2>
+          <p class="lead">Empresas desenvolvem produtos, investem em aquisição e ampliam suas estruturas, mas nem sempre conseguem transformar todo esse esforço em receita. Muitas vezes, o crescimento está limitado por gargalos que passam despercebidos.</p>
+        </div>
+        <div class="problems">
+          <article class="prob reveal"><span class="n">01</span><h3>Oportunidades não convertidas</h3><p>Leads, negociações e relacionamentos que não avançam por falhas de qualificação, abordagem ou acompanhamento.</p></article>
+          <article class="prob reveal"><span class="n">02</span><h3>Ofertas subvalorizadas</h3><p>Produtos tecnicamente competitivos que não comunicam bem seu valor nem sustentam uma precificação superior.</p></article>
+          <article class="prob reveal"><span class="n">03</span><h3>Distribuição limitada</h3><p>Dependência de indicações, de poucos canais comerciais ou da atuação direta dos fundadores.</p></article>
+          <article class="prob reveal"><span class="n">04</span><h3>Operação comercial ineficiente</h3><p>Processos pouco estruturados, baixa visibilidade de indicadores, equipes sem método e ferramentas desconectadas.</p></article>
+        </div>
+        <p class="closing reveal">Antes de buscar novas oportunidades, vale entender quanto valor a operação atual pode estar deixando de capturar.</p>
+      </div>
+    </section>
+
+    <!-- 03 ABORDAGEM -->
+    <section id="abordagem" class="alt">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">Nossa abordagem</span>
+          <h2>Crescimento não acontece por acaso. <span class="g">Ele é estruturado.</span></h2>
+          <p class="lead">Combinamos diagnóstico, estratégia, implementação e tecnologia para construir operações comerciais mais eficientes e escaláveis. Percorra as seis etapas.</p>
+        </div>
+        <div class="reveal" id="journey">
+          <div class="track" role="tablist" aria-label="Etapas da metodologia" id="track"><span class="track-fill" id="trackFill"></span></div>
+          <article class="stage" role="tabpanel" id="stage" aria-live="polite">
+            <div class="stage-main swap" id="stageMain"></div>
+            <div class="stage-side swap" id="stageSide"></div>
+          </article>
+          <div class="stage-nav"><span id="stageCount">Etapa 1 de 6</span><div><button class="round" id="prev" aria-label="Etapa anterior">←</button><button class="round" id="next" aria-label="Próxima etapa">→</button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 ADVISORY -->
+    <section id="advisory">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">Maestro Business Advisory</span>
+          <h2>Estratégia que não termina <span class="g">na apresentação.</span></h2>
+          <p class="lead">Atuamos ao lado dos empresários e de suas equipes para diagnosticar oportunidades, estruturar soluções e acompanhar a implementação comercial.</p>
+        </div>
+        <div class="adv">
+          <div class="reveal">
+            <div class="adv-card">
+              <span class="tag">Modelo principal</span>
+              <h3>Business Growth Advisory</h3>
+              <p>Uma intervenção estratégica personalizada, desenhada conforme as necessidades e o estágio de cada negócio. Não é curso nem mentoria: é trabalho sobre a operação real da empresa, com implementação assistida.</p>
+              <div class="timeline">
+                <small class="eyebrow">Formato de referência</small>
+                <div class="tl-bar"><div>90 dias</div><div>+ 90 dias</div></div>
+                <div class="tl-legend"><span>Intervenção e implantação</span><span>Acompanhamento estratégico</span></div>
+              </div>
+              <p class="note">Formato de referência, não obrigatório. A estrutura final depende do diagnóstico e do escopo contratado.</p>
+            </div>
+          </div>
+          <div class="phases reveal">
+            <div class="phase"><b>01</b><div><h4>Diagnóstico</h4><p>Compreensão do modelo de negócios, análise das oportunidades e identificação dos principais gargalos.</p></div></div>
+            <div class="phase"><b>02</b><div><h4>Estruturação</h4><p>Desenvolvimento das estratégias comerciais, ofertas, narrativas, processos e indicadores.</p></div></div>
+            <div class="phase"><b>03</b><div><h4>Implantação</h4><p>Implementação assistida das melhorias priorizadas, com capacitação e orientação da equipe.</p></div></div>
+            <div class="phase"><b>04</b><div><h4>Acompanhamento</h4><p>Checkpoints, análise de desempenho e otimização contínua dos processos comerciais.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 MAESTRO OS -->
+    <section id="maestro-os" class="alt">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">Maestro OS</span>
+          <h2>Inteligência aplicada <span class="g">à execução.</span></h2>
+          <p class="lead">Nossa metodologia é apoiada pelo Maestro OS, um ambiente de trabalho que reúne conhecimento, processos, acompanhamento e recursos de inteligência artificial aplicados ao crescimento comercial.</p>
+        </div>
+        <div class="os">
+          <div class="caps reveal" role="tablist" aria-label="Capacidades do Maestro OS" id="caps"></div>
+          <div class="reveal">
+            <div class="mock" aria-label="Mockup conceitual do Maestro OS">
+              <div class="mock-bar"><i></i><i></i><i></i><span>Maestro OS</span><em>Mockup conceitual</em></div>
+              <div class="mock-body">
+                <div class="mock-side" id="mockSide"></div>
+                <div class="mock-main">
+                  <div class="mock-title" id="mockTitle"></div>
+                  <div class="sk" style="width:62%"></div>
+                  <div class="mock-grid"><div><div class="sk" style="width:50%"></div><div class="sk"></div></div><div><div class="sk" style="width:40%"></div><div class="sk"></div></div><div><div class="sk" style="width:60%"></div><div class="sk"></div></div></div>
+                  <div class="mock-chart" id="mockChart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                  <div class="sk" style="width:80%"></div><div class="sk" style="width:46%"></div>
+                </div>
+              </div>
+            </div>
+            <p class="mock-cap">Representação ilustrativa, não é captura de tela do produto. A IA é um apoio operacional à nossa atuação, e os recursos variam conforme o escopo de cada projeto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 ATUAÇÃO -->
+    <section id="atuacao">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">Nossa atuação</span>
+          <h2>Uma estrutura. <span class="g">Diferentes caminhos para crescer.</span></h2>
+        </div>
+        <div class="comps">
+          <article class="comp reveal"><small>01</small><h3>BUSINESS DEVELOPMENT</h3><p>Desenvolvimento de negócios, canais de distribuição, parcerias estratégicas e novas oportunidades comerciais.</p></article>
+          <article class="comp reveal"><small>02</small><h3>BUSINESS ADVISORY</h3><p>Estratégia de crescimento, ofertas, processos comerciais, capacitação e estruturação de receitas.</p></article>
+          <article class="comp reveal"><small>03</small><h3>GROWTH TECHNOLOGY</h3><p>Infraestrutura tecnológica, inteligência artificial, automação comercial e sistemas de apoio ao crescimento.</p></article>
+        </div>
+        <p class="comps-foot reveal">Juntas, essas três competências formam a estrutura de <b style="color:var(--ink)">Financial Business Growth</b> da Maestro Business.</p>
+      </div>
+    </section>
+
+    <!-- 07 INDICADORES -->
+    <section id="indicadores" class="alt">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">Resultados e indicadores</span>
+          <h2>Crescimento precisa ser <span class="g">acompanhado por números.</span></h2>
+          <p class="lead">Cada projeto define metas e acompanha a evolução comercial a partir de indicadores como estes.</p>
+        </div>
+        <div class="dash reveal" id="dash">
+          <div class="dash-top"><h3>Painel de evolução comercial</h3><span class="tag">Exemplo ilustrativo · sem dados reais</span></div>
+          <div class="kpis" id="kpis"></div>
+          <div class="funnel" aria-label="Funil ilustrativo">
+            <div class="frow"><span>Oportunidades</span><i data-w="100"></i></div>
+            <div class="frow"><span>Qualificadas</span><i data-w="68"></i></div>
+            <div class="frow"><span>Propostas</span><i data-w="42"></i></div>
+            <div class="frow"><span>Negócios fechados</span><i data-w="24"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 PARA QUEM -->
+    <section id="para-quem">
+      <div class="shell">
+        <div class="head reveal">
+          <span class="eyebrow">Para quem é a Maestro</span>
+          <h2>Especialização para quem constrói negócios <span class="g">no mercado financeiro.</span></h2>
+          <p class="lead">Conhecer os produtos, a linguagem, os compradores e os desafios de distribuição do setor nos permite atuar com mais profundidade e menos curva de aprendizado.</p>
+        </div>
+        <div class="aud">
+          <article class="reveal"><h3>Financial Services</h3><p>Consultorias, escritórios de investimentos, empresas de gestão patrimonial e negócios financeiros especializados.</p></article>
+          <article class="reveal"><h3>Fintech &amp; Financial Technology</h3><p>Empresas que desenvolvem softwares, plataformas, soluções quantitativas e tecnologias para instituições financeiras.</p></article>
+          <article class="reveal"><h3>Financial Products</h3><p>Empresas que comercializam conhecimento, serviços, produtos e soluções especializadas no setor financeiro.</p></article>
+          <article class="reveal"><h3>Financial Business Infrastructure</h3><p>Empresas de tecnologia tributária, infraestrutura financeira e serviços empresariais ligados ao ecossistema financeiro.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 SOBRE -->
+    <section id="sobre" class="alt">
+      <div class="shell about">
+        <div class="reveal">
+          <span class="eyebrow">Sobre a Maestro</span>
+          <h2 style="margin-top:20px">Negócios crescem quando estratégia, pessoas e execução <span class="g">trabalham na mesma direção.</span></h2>
+          <div class="sign"><b>MAESTRO BUSINESS</b><span>Financial Business Growth.</span><span style="color:var(--muted)">Strategy. Business Development. Technology.</span></div>
+        </div>
+        <div class="reveal">
+          <p>A Maestro Business nasceu da experiência no desenvolvimento comercial de operações de serviços, tecnologia e produtos financeiros. Nossa atuação combina conhecimento de mercado, negociação estratégica, estruturação de receitas e desenvolvimento tecnológico.</p>
+          <p class="quote">O nome Maestro traduz nossa filosofia: coordenar competências, processos e recursos para produzir resultados que uma operação isolada dificilmente alcançaria.</p>
+          <p>Não somos agência de tráfego, escola de vendas ou consultoria genérica de marketing, e não somos instituição financeira, gestora ou casa de análise. Não precisamos executar todas as atividades de uma empresa: identificamos o que realmente move seu crescimento e estruturamos os recursos necessários para isso.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 CTA + FORM -->
+    <section id="diagnostico">
+      <div class="shell contact">
+        <div class="reveal">
+          <span class="eyebrow">Diagnóstico estratégico</span>
+          <h2 style="margin-top:20px">Sua empresa pode estar mais próxima do próximo ciclo de crescimento <span class="g">do que imagina.</span></h2>
+          <p class="lead">Antes de ampliar investimentos, contratar mais vendedores ou abrir novos canais, entenda onde estão os gargalos e as oportunidades da sua operação comercial.</p>
+          <a class="btn btn-ghost" href="https://maestrobusiness.com.br/#contato" target="_blank" rel="noopener">Conversar com a Maestro <span class="arr">→</span></a>
+        </div>
+        <form class="form reveal" id="leadForm" novalidate>
+          <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+          <div class="field"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization" required></div>
+          <div class="field"><label for="f-cargo">Cargo</label><input id="f-cargo" name="cargo" autocomplete="organization-title" required></div>
+          <div class="field"><label for="f-site">Site da empresa</label><input id="f-site" name="site" type="url" inputmode="url" placeholder="https://"></div>
+          <div class="field"><label for="f-seg">Segmento</label><select id="f-seg" name="segmento" required><option value="">Selecione</option><option>Financial Services</option><option>Fintech &amp; Financial Technology</option><option>Financial Products</option><option>Financial Business Infrastructure</option><option>Outro</option></select></div>
+          <div class="field"><label for="f-desafio">Principal desafio</label><select id="f-desafio" name="desafio" required><option value="">Selecione</option><option>Conversão de oportunidades</option><option>Oferta e precificação</option><option>Canais e distribuição</option><option>Processos e indicadores comerciais</option><option>Outro</option></select></div>
+          <div class="field full"><label for="f-contato">Contato profissional (e-mail ou telefone)</label><input id="f-contato" name="contato" autocomplete="email" required></div>
+          <button class="btn btn-primary" type="submit">Solicitar diagnóstico estratégico <span class="arr">→</span></button>
+          <p class="form-note" id="formNote">Ao enviar, abrimos uma conversa no WhatsApp com seus dados preenchidos para o nosso time comercial.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell foot">
+      <span><b style="color:var(--ink);letter-spacing:.14em">MAESTRO BUSINESS</b> · Financial Business Growth</span>
+      <nav aria-label="Rodapé"><a href="#abordagem">Abordagem</a><a href="#advisory">Advisory</a><a href="#maestro-os">Maestro OS</a><a href="#diagnostico">Diagnóstico</a></nav>
+      <span>© <span id="year"></span> Maestro Business</span>
+    </div>
+  </footer>
+
+  <script>
+    const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    $('#year').textContent=new Date().getFullYear();
+
+    // header, progress, menu, active link
+    const header=$('#header'),progress=$('#progress'),links=$$('.nav-links a');
+    const onScroll=()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;header.classList.toggle('scrolled',y>18);progress.style.width=`${max>0?y/max*100:0}%`;};
+    addEventListener('scroll',onScroll,{passive:true});onScroll();
+    const menuBtn=$('#menuBtn'),navLinks=$('#navLinks');
+    const setMenu=o=>{navLinks.classList.toggle('open',o);menuBtn.setAttribute('aria-expanded',o);menuBtn.textContent=o?'✕':'☰';};
+    menuBtn.addEventListener('click',()=>setMenu(!navLinks.classList.contains('open')));
+    links.forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+    const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}),{rootMargin:'-45% 0px -50% 0px'});
+    $$('main section[id]').forEach(s=>secObs.observe(s));
+
+    // reveal
+    const revObs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('visible');revObs.unobserve(e.target);if(e.target.id==='dash')$$('.frow i').forEach(i=>i.style.width=i.dataset.w+'%');}),{threshold:.12});
+    $$('.reveal').forEach(el=>revObs.observe(el));
+
+    // hero orbit
+    const orbit=$('#orbit'),orbitLogo=$('#orbitLogo');
+    const terms=['Distribuição','Ofertas','Parcerias','Vendas','Dados','Tecnologia','Receita'];
+    const nodes=terms.map(t=>{const n=document.createElement('span');n.className='orbit-node';n.textContent=t;orbit.appendChild(n);return n;});
+    const place=(time=0)=>{const w=orbit.clientWidth,r=w*.42,ph=time/12000;nodes.forEach((n,i)=>{const a=ph+Math.PI*2*i/nodes.length-Math.PI/2;n.style.left=`${w/2+Math.cos(a)*r}px`;n.style.top=`${w/2+Math.sin(a)*r}px`;});};
+    if(reduced)place();else{const loop=t=>{place(t);requestAnimationFrame(loop);};requestAnimationFrame(loop);let hot=0;setInterval(()=>{nodes.forEach(n=>n.classList.remove('hot'));nodes[hot++%nodes.length].classList.add('hot');},1800);}
+    addEventListener('resize',()=>reduced&&place());
+    if(matchMedia('(pointer:fine)').matches){orbit.addEventListener('pointermove',e=>{const r=orbit.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;orbitLogo.style.setProperty('--ry',`${x*14}deg`);orbitLogo.style.setProperty('--rx',`${-y*12}deg`);});orbit.addEventListener('pointerleave',()=>{orbitLogo.style.setProperty('--ry','0deg');orbitLogo.style.setProperty('--rx','0deg');});}
+
+    // journey
+    const steps=[
+      {k:'Business Intelligence',t:'Diagnóstico e inteligência de negócios',d:'Analisamos o modelo de negócios, as fontes de receita, os produtos, o funil comercial e os principais indicadores.',a:['Diagnóstico de receitas','Análise de funil','Mapeamento do pipeline','Auditoria de conversão','Avaliação de canais','Gargalos comerciais','Oportunidades existentes'],o:'Identificar onde estão as principais oportunidades de melhoria econômica.'},
+      {k:'Offer Strategy',t:'Estruturação e refinamento de ofertas',d:'Trabalhamos a arquitetura comercial de produtos e serviços para fortalecer diferenciação e percepção de valor.',a:['Posicionamento de produtos','Estratégia de precificação','Ofertas premium','Big Idea','Narrativa comercial','Copywriting','Proposta de valor','Apresentação e argumentação','Monetização'],o:'Ofertas mais competitivas, capazes de sustentar maior valor percebido.'},
+      {k:'Growth & Distribution',t:'Desenvolvimento de canais comerciais',d:'Ampliamos a aquisição de oportunidades qualificadas e reduzimos a dependência de canais isolados.',a:['Geração de demanda','Prospecção B2B','Social selling','Outbound','Inbound','Canais de aquisição','Parcerias comerciais','Relacionamentos','Distribuição','Segmentação'],o:'Mecanismos consistentes de geração e desenvolvimento de oportunidades.'},
+      {k:'Sales Engineering',t:'Closing, negociação e performance comercial',d:'Desenvolvemos processos e metodologias para aumentar a eficiência das reuniões e negociações.',a:['Estruturação de SDR','Qualificação','Discovery calls','Pitch comercial','Reuniões de vendas','Negociação consultiva','Closing','Gestão de objeções','Follow-up','Análise de gravações','Treinamento de equipes','Playbooks'],o:'Profissionalizar a operação de vendas e elevar sua capacidade de conversão.'},
+      {k:'Revenue Operations',t:'Processos, indicadores e gestão de receitas',d:'Conectamos estratégia, pessoas, processos e tecnologia para ganhar previsibilidade e eficiência operacional.',a:['Estruturação de CRM','Gestão de pipeline','Indicadores de desempenho','Conversão por etapa','Produtividade comercial','Metas e acompanhamento','Dashboards','Automação de processos','Padronização operacional'],o:'Uma operação organizada, mensurável e menos dependente de improviso.'},
+      {k:'Implementation & Advisory',t:'Implantação e acompanhamento estratégico',d:'Participamos da estruturação das melhorias e acompanhamos sua implementação.',a:['Plano de ação','Implantação assistida','Treinamento de equipe','Checkpoints estratégicos','Acompanhamento de indicadores','Revisão de execução','Otimização comercial','Novas oportunidades'],o:'Transformar estratégia em processos implementados e acompanhados por indicadores.'}
+    ];
+    const track=$('#track'),fill=$('#trackFill'),sMain=$('#stageMain'),sSide=$('#stageSide');let cur=-1;
+    steps.forEach((s,i)=>{const b=document.createElement('button');b.className='node';b.setAttribute('role','tab');b.setAttribute('aria-controls','stage');b.innerHTML=`<i>0${i+1}</i><span>${s.k}</span>`;b.setAttribute('aria-label',`Etapa ${i+1}: ${s.k}`);track.appendChild(b);});
+    const nodeBtns=$$('.node',track);
+    function go(i,anim=true){if(i===cur)return;cur=i;const s=steps[i];
+      nodeBtns.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;b.classList.toggle('done',k<i);});
+      fill.style.width=`calc((100% - 100%/6) * ${i/5})`;
+      $('#stageCount').textContent=`Etapa ${i+1} de 6`;
+      const draw=()=>{sMain.innerHTML=`<span class="eyebrow">Etapa 0${i+1} · ${s.k}</span><h3>${s.t}</h3><p>${s.d}</p><div class="obj"><small>Objetivo</small><p>${s.o}</p></div>`;sSide.innerHTML=`<small>Atividades</small><ul class="acts">${s.a.map((x,k)=>`<li style="animation-delay:${k*35}ms">${x}</li>`).join('')}</ul>`;[sMain,sSide].forEach(e=>e.classList.remove('out'));};
+      if(!anim||reduced)return draw();[sMain,sSide].forEach(e=>e.classList.add('out'));setTimeout(draw,200);}
+    nodeBtns.forEach((b,i)=>{b.addEventListener('click',()=>go(i));b.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const n=(i+d+6)%6;nodeBtns[n].focus();go(n);});});
+    $('#prev').addEventListener('click',()=>go((cur+5)%6));$('#next').addEventListener('click',()=>go((cur+1)%6));
+    go(0,false);
+
+    // Maestro OS — atualize "status" conforme o estado real de cada recurso:
+    // 'uso' = em uso hoje · 'impl' = em implementação · 'demanda' = desenvolvido por projeto
+    const STATUS_LABEL={uso:'Em uso',impl:'Em implementação',demanda:'Sob escopo do projeto'};
+    const caps=[
+      {n:'Commercial Intelligence',d:'Organização de diagnósticos, indicadores e informações comerciais.',status:'impl',bars:[40,55,48,70,62,80,74]},
+      {n:'AI Sales Analysis',d:'Apoio à análise de reuniões, objeções, conversões e oportunidades.',status:'impl',bars:[30,62,45,58,40,66,50]},
+      {n:'Knowledge & Training',d:'Metodologias e trilhas gravadas de capacitação comercial.',status:'impl',bars:[20,35,50,62,70,78,86]},
+      {n:'Business Automation',d:'Automações e agentes de IA desenvolvidos conforme as necessidades e o escopo de cada projeto.',status:'demanda',bars:[60,60,72,72,84,84,92]},
+      {n:'Performance Tracking',d:'Acompanhamento de metas, indicadores e evolução das iniciativas comerciais.',status:'impl',bars:[35,42,50,57,64,72,80]}
+    ];
+    const capsEl=$('#caps'),side=$('#mockSide');
+    capsEl.innerHTML=caps.map((c,i)=>`<button class="cap" role="tab" aria-selected="false" data-i="${i}"><strong>${c.n}</strong><span class="status ${c.status==='impl'?'impl':''}">${STATUS_LABEL[c.status]}</span><p>${c.d}</p></button>`).join('');
+    side.innerHTML=caps.map(c=>`<span>${c.n.replace('Commercial ','').replace('Business ','').replace('Performance ','')}</span>`).join('');
+    const capBtns=$$('.cap'),sideItems=$$('span',side),bars=$$('#mockChart b');let capI=0,capTimer;
+    function setCap(i,user){capI=i;capBtns.forEach((b,k)=>b.setAttribute('aria-selected',k===i));sideItems.forEach((s,k)=>s.classList.toggle('on',k===i));$('#mockTitle').textContent=caps[i].n;bars.forEach((b,k)=>b.style.height=caps[i].bars[k]+'%');
+      clearTimeout(capTimer);if(!user&&!reduced)capTimer=setTimeout(()=>setCap((capI+1)%caps.length),4200);}
+    capBtns.forEach((b,i)=>{b.addEventListener('click',()=>setCap(i,true));b.addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();const n=(i+d+caps.length)%caps.length;capBtns[n].focus();setCap(n,true);});});
+    setCap(0);
+
+    // KPIs (ilustrativos: sem valores, apenas o que cada indicador mede)
+    const kpis=[['Receita por oportunidade','Valor médio gerado por oportunidade trabalhada'],['Ticket médio','Valor médio por negócio fechado'],['Taxa de conversão','Avanço entre etapas do funil'],['Eficiência do funil','Esforço comercial por negócio gerado'],['Oportunidades qualificadas','Volume dentro do perfil ideal'],['Produtividade comercial','Resultado por pessoa e por ciclo'],['Ciclo de vendas','Tempo do primeiro contato ao fechamento'],['Margem de contribuição','Quanto cada venda contribui para o resultado']];
+    const paths=['M0 24 L20 20 L40 22 L60 14 L80 12 L100 6','M0 22 L20 22 L40 16 L60 18 L80 10 L100 8','M0 26 L20 18 L40 20 L60 12 L80 14 L100 6','M0 20 L20 18 L40 14 L60 15 L80 9 L100 7','M0 26 L20 22 L40 18 L60 16 L80 10 L100 4','M0 22 L20 20 L40 21 L60 14 L80 12 L100 9','M0 6 L20 10 L40 12 L60 16 L80 18 L100 22','M0 22 L20 19 L40 20 L60 15 L80 13 L100 10'];
+    $('#kpis').innerHTML=kpis.map(([t,d],i)=>`<div class="kpi"><b>${t}</b><span>${d}</span><svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="${paths[i]}" style="transition-delay:${i*90}ms"/></svg></div>`).join('');
+
+    // Hover glow
+    $$('.comp').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',`${e.clientX-r.left}px`);c.style.setProperty('--my',`${e.clientY-r.top}px`);}));
+
+    // Formulário de diagnóstico → canal comercial (WhatsApp da Maestro)
+    const WHATSAPP='551148638680';
+    $('#leadForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+      if(!f.checkValidity()){f.reportValidity();return;}
+      const v=n=>f.elements[n].value.trim();
+      const msg=`Olá, Maestro Business. Quero solicitar um diagnóstico estratégico.\n\nNome: ${v('nome')}\nEmpresa: ${v('empresa')}\nCargo: ${v('cargo')}\nSite: ${v('site')||'—'}\nSegmento: ${v('segmento')}\nPrincipal desafio: ${v('desafio')}\nContato: ${v('contato')}`;
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`,'_blank','noopener');
+      $('#formNote').textContent='Abrimos o WhatsApp com seus dados. Se nada apareceu, verifique o bloqueador de pop-ups.';});
+  </script>
+</body>
+</html>
