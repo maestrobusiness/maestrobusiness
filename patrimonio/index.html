@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maestro: conversa inicial</title>
+<meta name="description" content="Seis perguntas, menos de um minuto. Se fizer sentido para os dois lados, marcamos uma conversa reservada.">
+<meta name="theme-color" content="#0a0a08">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a0a08;--ink:#f7f3ea;--mut:#a8a396;--line:#35322a;--gold:#dcb56a;--err:#f0a08c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.14;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,58px)}h2{font-size:clamp(27px,3.6vw,40px)}
+p{margin:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#bar{position:fixed;inset:0 0 auto;height:3px;z-index:3;background:#1b1a15}
+#bar i{display:block;height:100%;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+header{position:fixed;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,56px)}
+header svg{width:34px;height:29px;display:block}
+#volta{background:none;border:0;color:var(--mut);min-height:44px;padding:0 4px;cursor:pointer}
+#volta:hover{color:var(--ink)}
+#foto{position:fixed;inset:0;z-index:-1;opacity:0;transition:opacity .9s}
+#foto.on{opacity:1}
+#foto img{position:absolute;right:0;top:0;height:100%;width:56%;object-fit:cover;object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+main{min-height:100dvh;display:grid;align-items:center;padding:96px clamp(20px,5vw,56px) 84px}
+.tela{width:100%;max-width:680px;margin-inline:auto;animation:entra .42s cubic-bezier(.2,.8,.2,1)}
+.tela.larga{max-width:1180px}.larga>*{max-width:560px}
+.volta .tela{animation-name:desce}
+@keyframes entra{from{opacity:0;transform:translateY(34px)}}
+@keyframes desce{from{opacity:0;transform:translateY(-34px)}}
+.sub{color:var(--mut);margin-top:16px}
+.ops{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:10px}
+.ops button{width:100%;min-height:56px;display:flex;align-items:center;gap:14px;text-align:left;padding:10px 16px;background:rgba(247,243,234,.035);border:1px solid var(--line);border-radius:6px;cursor:pointer;transition:border-color .15s,background .15s}
+.ops button:hover{border-color:#8c7443;background:rgba(220,181,106,.07)}
+.ops button[aria-pressed=true]{border-color:var(--gold);background:rgba(220,181,106,.14)}
+.ops b{flex:none;width:26px;height:26px;display:grid;place-items:center;font-weight:500;font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:4px}
+.ops [aria-pressed=true] b{background:var(--gold);border-color:var(--gold);color:#14120c}
+#nome{display:block;width:100%;margin-top:30px;padding:10px 0 12px;background:none;border:0;border-bottom:2px solid var(--line);border-radius:0;font-size:clamp(22px,3vw,30px);outline:0}
+#nome:focus{border-color:var(--gold)}#nome::placeholder{color:#6f6b60}
+#erro{color:var(--err);min-height:24px;margin-top:10px;font-size:15px}
+.ir{display:inline-flex;align-items:center;justify-content:center;min-height:54px;margin-top:30px;padding:0 28px;border:0;border-radius:6px;background:var(--gold);color:#14120c;font-weight:500;text-decoration:none;cursor:pointer;transition:background .15s}
+.ir:hover{background:#e8c684}
+.nota{color:var(--mut);font-size:14px;margin-top:18px}
+.nota a{color:var(--ink)}
+footer{position:fixed;inset:auto 0 0;padding:14px clamp(20px,5vw,56px);color:#8f8a7d;font-size:13px;line-height:1.4;background:linear-gradient(transparent,var(--bg) 45%)}
+@media(max-width:760px){#foto img{width:100%;height:58%;object-position:50% 34%;-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent)}main.ini{align-items:end;padding-bottom:104px}main{padding-bottom:104px}}
+@media(max-height:620px){main{padding-top:76px}footer{position:static}main{min-height:calc(100dvh - 60px);padding-bottom:20px}}
+</style>
+<div id="bar" role="progressbar" aria-label="Progresso" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><i></i></div>
+<header>
+<svg viewBox="100 90 880 780" fill="none" stroke="#dcb56a" stroke-width="42" role="img" aria-label="Maestro"><path d="M135 125 L850 700 L945 125 L230 700 Z"/><path d="M150 150 L540 815 L930 150"/></svg>
+<button id="volta" type="button" hidden>Voltar</button>
+</header>
+<div id="foto" class="on" aria-hidden="true"><img alt="" src="data:image/avif;base64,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"></div>
+<main id="m" class="ini"><section class="tela larga">
+<h1>A sua empresa já tem quem conduza. E o seu patrimônio?</h1>
+<p class="sub">Seis perguntas, menos de um minuto. Se fizer sentido para os dois lados, marcamos uma conversa reservada.</p>
+<button class="ir" type="button" id="comeca">Começar</button>
+</section></main>
+<footer>Investimentos envolvem risco, inclusive de perda do valor investido. A Maestro pode ser remunerada pelos produtos que distribui.</footer>
+<script>
+{
+// ===== O que dá para mudar =====
+const WHATSAPP='551148638680';
+const INSTAGRAM='https://www.instagram.com/maestrobusinessbr/';
+// false = toda resposta segue para o WhatsApp. true = respostas marcadas com "fora" não seguem.
+const FILTRO=false;
+const P=[
+ {id:'nome',q:'Como podemos te chamar?'},
+ {id:'papel',r:'Papel',q:n=>`${n}, qual é o seu papel na empresa?`,o:['Dono ou sócio','Diretor',{t:'Outro cargo',fora:1},{t:'Não tenho empresa',fora:1}]},
+ {id:'fat',r:'Faturamento por mês',q:'Quanto a empresa fatura por mês?',o:['Até R$ 100 mil','De R$ 100 mil a R$ 500 mil','De R$ 500 mil a R$ 2 milhões','Acima de R$ 2 milhões','Prefiro não dizer']},
+ {id:'pat',r:'Patrimônio',q:'E fora da empresa, quanto você já construiu?',s:'Some investimentos e outros bens. Uma faixa basta.',o:[{t:'Menos de R$ 50 mil',fora:1},'De R$ 50 mil a R$ 250 mil','De R$ 250 mil a R$ 1 milhão','Acima de R$ 1 milhão']},
+ {id:'dor',r:'O que mais incomoda',q:'O que mais te incomoda no seu patrimônio hoje?',o:['Não tenho tempo de cuidar','Decido sem critério claro','Está tudo em um país só','Dependo da indicação de alguém','Outro motivo']},
+ {id:'quando',r:'Quando quer resolver',q:'Quando você quer resolver isso?',o:['Agora','Nos próximos três meses',{t:'Só estou pesquisando',fora:1}]}
+];
+// ================================
+const $=i=>document.getElementById(i),m=$('m'),R={};let i=-1,trava=0;
+const txt=o=>o.t||o,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const primeiro=()=>(R.nome||'').trim().split(/\s+/)[0];
+const serve=()=>!FILTRO||P.every(p=>!p.o||!p.o.find(o=>txt(o)===R[p.id])?.fora);
+const msg=()=>`Olá, Maestro! Vim pelo vídeo e respondi o formulário.\n\nNome: ${R.nome.trim()}\n`+P.filter(p=>p.o).map(p=>`${p.r}: ${R[p.id]}`).join('\n');
+function mostra(h,volta){
+ m.className=(i<0?'ini':'')+(volta?' volta':'');m.innerHTML=h;
+ $('volta').hidden=i<0;$('foto').classList.toggle('on',i<0||i>=P.length);
+ const n=Math.max(0,Math.min(i,P.length));$('bar').firstChild.style.transform=`scaleX(${n/P.length})`;$('bar').setAttribute('aria-valuenow',n);
+ scrollTo(0,0);
+}
+const inicio=m.innerHTML;
+function vai(n,volta){
+ i=n;trava=0;
+ if(i<0){mostra(inicio,volta);$('comeca').onclick=()=>vai(0);$('comeca').focus({preventScroll:true});}
+ else if(i<P.length){
+  const p=P[i],q=esc(typeof p.q==='function'?p.q(primeiro()):p.q);
+  if(!p.o){
+   mostra(`<form class="tela" novalidate><h2><label for="nome">${q}</label></h2><input id="nome" name="nome" autocomplete="given-name" maxlength="60" placeholder="Seu nome" aria-describedby="erro"><p id="erro" role="alert"></p><button class="ir" style="margin-top:12px">Continuar</button></form>`,volta);
+   const c=$('nome');c.value=R.nome||'';c.focus();c.oninput=()=>{R.nome=c.value;$('erro').textContent=''};
+   m.firstChild.onsubmit=e=>{e.preventDefault();if(c.value.trim().length<2){$('erro').textContent='Escreva o seu nome para continuar.';c.focus();return}R.nome=c.value;vai(1)};
+  }else{
+   mostra(`<section class="tela"><h2 tabindex="-1" style="outline:0">${q}</h2>${p.s?`<p class="sub">${p.s}</p>`:''}<ul class="ops">${p.o.map((o,k)=>`<li><button type="button" data-k="${k}" aria-pressed="${R[p.id]===txt(o)}"><b aria-hidden="true">${'ABCDE'[k]}</b>${txt(o)}</button></li>`).join('')}</ul></section>`,volta);
+   m.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>escolhe(+b.dataset.k));m.querySelector('h2').focus({preventScroll:true});
+  }
+ }else if(serve()){
+  mostra(`<section class="tela larga"><h2 tabindex="-1" style="outline:0">Tudo certo, ${esc(primeiro())}.</h2><p class="sub">Falta um toque. O WhatsApp abre com as suas respostas prontas: é só enviar, e a gente combina o melhor horário.</p><a class="ir" id="zap" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}">Enviar pelo WhatsApp</a><p class="nota">Esta página não guarda nada. As respostas só chegam à Maestro se você enviar a mensagem.</p></section>`);m.querySelector('h2').focus({preventScroll:true});
+ }else{
+  mostra(`<section class="tela larga"><h2 tabindex="-1" style="outline:0">Obrigado pela sinceridade, ${esc(primeiro())}.</h2><p class="sub">Pelo que você contou, esta conversa ainda não é o melhor próximo passo. Todo dia publicamos um vídeo curto sobre como decidir com regra. Comece por lá.</p><a class="ir" target="_blank" rel="noopener" href="${INSTAGRAM}">Seguir a Maestro no Instagram</a><p class="nota">Esta página não guarda as suas respostas.</p></section>`);m.querySelector('h2').focus({preventScroll:true});
+ }
+}
+function escolhe(k){
+ const p=P[i];if(trava||!p?.o?.[k])return;trava=1;R[p.id]=txt(p.o[k]);
+ m.querySelectorAll('[data-k]').forEach((b,j)=>b.setAttribute('aria-pressed',j===k));const n=i+1;setTimeout(()=>vai(n),260);
+}
+$('volta').onclick=()=>{if(!trava)vai(i-1,1)};
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='INPUT')return;
+ const k='abcde'.indexOf(e.key.toLowerCase());if(e.key.length===1&&k>=0)escolhe(k);
+});
+$('comeca').onclick=()=>vai(0);
+}
+</script>
+</body>
+</html>
