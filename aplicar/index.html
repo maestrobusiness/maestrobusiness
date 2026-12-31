@@ -46,8 +46,8 @@ main{min-height:100dvh;display:grid;align-items:center;padding:96px clamp(20px,5
 .ops button[aria-pressed=true]{border-color:var(--gold);background:rgba(220,181,106,.14)}
 .ops b{flex:none;width:26px;height:26px;display:grid;place-items:center;font-weight:500;font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:4px}
 .ops [aria-pressed=true] b{background:var(--gold);border-color:var(--gold);color:#14120c}
-#nome{display:block;width:100%;margin-top:30px;padding:10px 0 12px;background:none;border:0;border-bottom:2px solid var(--line);border-radius:0;font-size:clamp(22px,3vw,30px);outline:0}
-#nome:focus{border-color:var(--gold)}#nome::placeholder{color:#6f6b60}
+#fone,#nome{display:block;width:100%;margin-top:30px;padding:10px 0 12px;background:none;border:0;border-bottom:2px solid var(--line);border-radius:0;font-size:clamp(22px,3vw,30px);outline:0}
+#nome:focus,#fone:focus{border-color:var(--gold)}#fone::placeholder,#nome::placeholder{color:#6f6b60}
 #erro{color:var(--err);min-height:24px;margin-top:10px;font-size:15px}
 .ir{display:inline-flex;align-items:center;justify-content:center;min-height:54px;margin-top:30px;padding:0 28px;border:0;border-radius:6px;background:var(--gold);color:#14120c;font-weight:500;text-decoration:none;cursor:pointer;transition:background .15s}
 .ir:hover{background:#e8c684}
@@ -75,6 +75,8 @@ const WHATSAPP='551148638680';
 const INSTAGRAM='https://www.instagram.com/maestrobusinessbr/';
 // false = toda resposta segue para o WhatsApp. true = respostas marcadas com "fora" não seguem.
 const FILTRO=false;
+// Receptor de leads (leads/receptor.gs, termina em /exec). Vazio = não guarda nada, só WhatsApp.
+const LEADS='https://script.google.com/macros/s/AKfycbytP9MGAadlsOz8foKkY0meA9nb5bdtoBDd2TVKfFlv7XB5FYHvAQslp1Ixmzn84Q_j/exec';
 const P=[
  {id:'nome',q:'Como podemos te chamar?'},
  {id:'papel',r:'Perfil',q:n=>`${n}, o que mais descreve você hoje?`,o:['Dono ou sócio de empresa','Executivo, diretor ou C-level','Investidor','Outro perfil']},
@@ -96,6 +98,13 @@ function mostra(h,volta){
  const n=Math.max(0,Math.min(i,P.length));$('bar').firstChild.style.transform=`scaleX(${n/P.length})`;$('bar').setAttribute('aria-valuenow',n);
  scrollTo(0,0);
 }
+let enviado='';
+function guarda(){
+ if(!LEADS)return;
+ const b=new URLSearchParams({tipo:'patrimonio',nome:R.nome.trim(),whatsapp:R.fone,papel:R.papel,fat:R.fat||'',pat:R.pat,dor:R.dor,quando:R.quando,origem:new URLSearchParams(location.search).get('mbpromo')||new URLSearchParams(location.search).get('utm_source')||'direto'});
+ if(b+''===enviado)return;enviado=b+'';
+ fetch(LEADS,{method:'POST',body:b,keepalive:true}).then(r=>r.json()).then(j=>{if(!j.ok)throw 0}).catch(()=>{enviado='';const n=m.querySelector('.nota');if(n&&i>=P.length)n.textContent='Não conseguimos registrar suas respostas. Envie pelo WhatsApp para chegarem à Maestro.'});
+}
 const inicio=m.innerHTML;
 function vai(n,volta){
  while(P[n]&&!vale(P[n]))n+=volta?-1:1;
@@ -104,17 +113,18 @@ function vai(n,volta){
  else if(i<P.length){
   const p=P[i],q=esc(typeof p.q==='function'?p.q(primeiro()):p.q);
   if(!p.o){
-   mostra(`<form class="tela" novalidate><h2><label for="nome">${q}</label></h2><input id="nome" name="nome" autocomplete="given-name" maxlength="60" placeholder="Seu nome" aria-describedby="erro"><p id="erro" role="alert"></p><button class="ir" style="margin-top:12px">Continuar</button></form>`,volta);
+   mostra(`<form class="tela" novalidate><h2><label for="nome">${q}</label></h2><input id="nome" name="nome" autocomplete="given-name" maxlength="60" placeholder="Seu nome" aria-describedby="erro">${LEADS?`<label for="fone" class="sub" style="display:block">Seu WhatsApp, com DDD</label><input id="fone" name="tel" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="(11) 90000-0000" aria-describedby="erro">`:''}<p id="erro" role="alert"></p><button class="ir" style="margin-top:12px">Continuar</button>${LEADS?'<p class="nota">Ao final, a Maestro guarda suas respostas para falar com você. <a href="/privacidade/">Privacidade</a></p>':''}</form>`,volta);
    const c=$('nome');c.value=R.nome||'';c.focus();c.oninput=()=>{R.nome=c.value;$('erro').textContent=''};
-   m.firstChild.onsubmit=e=>{e.preventDefault();if(c.value.trim().length<2){$('erro').textContent='Escreva o seu nome para continuar.';c.focus();return}R.nome=c.value;vai(1)};
+   const f=$('fone');if(f){f.value=R.fone||'';f.oninput=()=>{R.fone=f.value;$('erro').textContent=''}}
+   m.firstChild.onsubmit=e=>{e.preventDefault();if(c.value.trim().length<2){$('erro').textContent='Escreva o seu nome para continuar.';c.focus();return}R.nome=c.value;if(f&&f.value.replace(/\D/g,'').length<10){$('erro').textContent='Escreva o WhatsApp com DDD.';f.focus();return}vai(1)};
   }else{
    mostra(`<section class="tela"><h2 tabindex="-1" style="outline:0">${q}</h2>${p.s?`<p class="sub">${p.s}</p>`:''}<ul class="ops">${p.o.map((o,k)=>`<li><button type="button" data-k="${k}" aria-pressed="${R[p.id]===txt(o)}"><b aria-hidden="true">${'ABCDE'[k]}</b>${txt(o)}</button></li>`).join('')}</ul></section>`,volta);
    m.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>escolhe(+b.dataset.k));m.querySelector('h2').focus({preventScroll:true});
   }
- }else if(serve()){
-  mostra(`<section class="tela larga"><h2 tabindex="-1" style="outline:0">Tudo certo, ${esc(primeiro())}.</h2><p class="sub">Falta um toque. O WhatsApp abre com as suas respostas prontas: é só enviar, e a gente combina o melhor horário.</p><a class="ir" id="zap" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}">Enviar pelo WhatsApp</a><p class="nota">Esta página não guarda nada. As respostas só chegam à Maestro se você enviar a mensagem.</p></section>`);m.querySelector('h2').focus({preventScroll:true});
+ }else if(guarda(),serve()){
+  mostra(`<section class="tela larga"><h2 tabindex="-1" style="outline:0">Tudo certo, ${esc(primeiro())}.</h2><p class="sub">Falta um toque. O WhatsApp abre com as suas respostas prontas: é só enviar, e a gente combina o melhor horário.</p><a class="ir" id="zap" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}">Enviar pelo WhatsApp</a><p class="nota">${LEADS?'Suas respostas foram enviadas à Maestro. O WhatsApp só adianta a conversa.':'Esta página não guarda nada. As respostas só chegam à Maestro se você enviar a mensagem.'}</p></section>`);m.querySelector('h2').focus({preventScroll:true});
  }else{
-  mostra(`<section class="tela larga"><h2 tabindex="-1" style="outline:0">Obrigado pela sinceridade, ${esc(primeiro())}.</h2><p class="sub">Pelo que você contou, esta conversa ainda não é o melhor próximo passo. Todo dia publicamos um vídeo curto sobre como decidir com regra. Comece por lá.</p><a class="ir" target="_blank" rel="noopener" href="${INSTAGRAM}">Seguir a Maestro no Instagram</a><p class="nota">Esta página não guarda as suas respostas.</p></section>`);m.querySelector('h2').focus({preventScroll:true});
+  mostra(`<section class="tela larga"><h2 tabindex="-1" style="outline:0">Obrigado pela sinceridade, ${esc(primeiro())}.</h2><p class="sub">Pelo que você contou, esta conversa ainda não é o melhor próximo passo. Todo dia publicamos um vídeo curto sobre como decidir com regra. Comece por lá.</p><a class="ir" target="_blank" rel="noopener" href="${INSTAGRAM}">Seguir a Maestro no Instagram</a><p class="nota">${LEADS?'Suas respostas foram enviadas à Maestro.':'Esta página não guarda as suas respostas.'}</p></section>`);m.querySelector('h2').focus({preventScroll:true});
  }
 }
 function escolhe(k){

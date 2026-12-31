@@ -1,0 +1,68 @@
+# O lucro saiu da empresa. Agora ele pode pagar imposto de novo
+
+Desde janeiro de 2026, dividendos acima de R$ 50 mil no mês têm retenção de 10%. A data e o valor da retirada viraram decisão de patrimônio.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/financas-empresariais/dividendos-tributacao-dono-de-empresa/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Desde janeiro de 2026, lucros e dividendos acima de R$ 50 mil pagos no mesmo mês por uma empresa a uma mesma pessoa física residente no Brasil têm retenção de 10% sobre o total (Lei 15.270/2025). Quem soma mais de R$ 600 mil de rendimentos no ano entra ainda no cálculo da tributação mínima, de até 10%.
+
+R$ 50 mil no mês: nenhuma retenção. R$ 60 mil: R$ 6 mil ficam na fonte.
+
+A diferença não está nos R$ 10 mil a mais. A lei aplica os 10% sobre o **total** do mês.
+
+## Quem decidiu, e o que mudou
+
+A Lei 15.270, de novembro de 2025, criou duas camadas para a pessoa física:
+
+| Camada | Quando entra | Quanto |
+| --- | --- | --- |
+| Mensal | Mais de R$ 50 mil da mesma empresa para a mesma pessoa, no mesmo mês | 10% retidos sobre o total |
+| Anual | Mais de R$ 600 mil de rendimentos no ano | Alíquota mínima que sobe até 10% a partir de R$ 1,2 milhão |
+
+A retenção mensal funciona como antecipação: ela é descontada no cálculo anual. A lei também prevê um redutor quando a soma do imposto da empresa e do sócio passa de certo limite.
+
+Um exemplo da faixa anual: com R$ 900 mil de rendimentos na base de cálculo, a alíquota mínima é de 5%, metade do caminho entre R$ 600 mil e R$ 1,2 milhão.
+
+## O que isso muda para o dono
+
+Durante anos, a retirada seguiu a necessidade: precisou, tirou. Agora valor e data têm custo.
+
+Três perguntas para levar ao contador:
+
+1. Quanto vou precisar no ano, e em quais meses?
+2. Quanto do lucro fica melhor na empresa, e por qual motivo de negócio?
+3. Quanto a empresa já paga de imposto, e o redutor se aplica a mim?
+
+Planejar não é inventar atalho. Dividir pagamento sem motivo ou lançar despesa pessoal na empresa cria um problema maior do que o imposto.
+
+## E o dinheiro que saiu?
+
+Se cada real retirado pode custar mais, o que acontece com ele depois importa mais também. Pagar imposto para deixar o valor parado, ou para seguir a dica da semana, é perder duas vezes.
+
+Antes da próxima retirada, defina o destino: reserva, uso da família ou [patrimônio com regra](https://maestrobusiness.com.br/mercado-financeiro/regra-para-o-patrimonio-do-empresario/).
+
+> Conteúdo educativo. Não é recomendação de investimento nem orientação tributária individual.
+
+## Perguntas frequentes
+
+### A retenção de 10% vale só sobre o que passa de R$ 50 mil?
+
+Não. Segundo a lei, ela incide sobre o total pago no mês. Em R$ 60 mil, a retenção é de R$ 6 mil.
+
+### A retenção é o imposto final?
+
+Não necessariamente. O valor retido é descontado no cálculo da tributação mínima e entra no ajuste da declaração anual.
+
+### Lucros de 2025 pagam?
+
+A lei deixa de fora lucros apurados até 2025 cuja distribuição foi aprovada até 31 de dezembro de 2025, desde que pagos nos termos aprovados. Confirme o seu caso com o contador, inclusive se houve decisão judicial sobre o prazo.
+
+## Fontes
+
+- Lei nº 15.270, de 26 de novembro de 2025, Presidência da República: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm

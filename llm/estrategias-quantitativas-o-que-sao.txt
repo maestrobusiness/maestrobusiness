@@ -1,0 +1,53 @@
+# Estratégias quantitativas: o que são e como são testadas
+
+Regras objetivas, dados históricos e testes de robustez. Uma introdução ao investimento sistemático, sem promessas de retorno.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/estrategias-quantitativas-o-que-sao/
+- Autor: Redação Maestro
+- Publicado em: 2026-11-23
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Estratégia quantitativa é um conjunto de regras objetivas de entrada, saída e tamanho de posição, definidas com dados e executadas de forma sistemática. Ela traz disciplina, mas não elimina risco: resultados de testes passados não garantem o futuro.
+
+Uma estratégia quantitativa é um conjunto de **regras objetivas** de entrada, saída e dimensionamento de posições, definidas a partir de dados e executadas de forma sistemática, muitas vezes de forma automatizada.
+
+## Discricionário x sistemático
+
+- **Discricionário**: o gestor ou investidor decide caso a caso.
+- **Sistemático**: a decisão segue regras definidas antes, aplicadas sempre da mesma forma.
+
+A vantagem do sistemático é a disciplina e a possibilidade de testar as regras com dados. A limitação é que o passado não garante o futuro.
+
+## Como uma estratégia é testada
+
+### Backtest
+
+Aplicar as regras a dados históricos para ver como teriam se comportado.
+
+### Teste fora da amostra
+
+Reservar um período que a estratégia nunca "viu" durante a construção e verificar se o comportamento se mantém.
+
+### Robustez
+
+Variar parâmetros, custos e condições de mercado para ver se o resultado depende de um ajuste fino demais.
+
+### Simulação em papel
+
+Operar com preços reais, sem dinheiro, antes de qualquer alocação.
+
+## Os riscos principais
+
+- **Sobreajuste (overfitting)**: regras que "decoraram" o passado e não funcionam no futuro.
+- **Custos subestimados**: corretagem, deslizamento e liquidez reduzem resultados reais.
+- **Mudança de regime**: o mercado muda e a estratégia pode parar de funcionar.
+- **Concentração**: várias estratégias parecidas podem ser, na prática, uma única aposta.
+
+## Tecnologia não é gestão
+
+Software de pesquisa e execução quantitativa é uma ferramenta. Licenciar tecnologia é diferente de contratar gestão de recursos, que é atividade regulada e exige autorização específica.
+
+> Conteúdo educativo. Não é recomendação de investimento. Rentabilidade passada não é garantia de rentabilidade futura.

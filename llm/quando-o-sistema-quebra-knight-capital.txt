@@ -1,0 +1,60 @@
+# 45 minutos, US$ 460 milhões: o que acontece quando o sistema não tem limite
+
+Em 2012, uma corretora americana instalou um software novo em sete de oito servidores. O oitavo custou mais de US$ 460 milhões.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/quando-o-sistema-quebra-knight-capital/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Em 1º de agosto de 2012, a Knight Capital perdeu mais de US$ 460 milhões em cerca de 45 minutos porque um de seus oito servidores não recebeu a atualização do software. Segundo a SEC, faltaram revisão da instalação e limites de capital ligados a uma trava automática.
+
+Na manhã de 1º de agosto de 2012, a corretora Knight Capital tinha 212 pequenas ordens de clientes para executar. Em cerca de 45 minutos, seu sistema fez mais de 4 milhões de execuções, em 154 ações. A empresa perdeu mais de US$ 460 milhões.
+
+Não foi uma aposta errada sobre o mercado. Foi uma falha de instalação sem trava.
+
+## O oitavo servidor
+
+A Knight havia preparado um código novo para o seu roteador de ordens, que rodava em oito servidores. Um técnico deixou de copiar o código para um deles. Ninguém revisou a instalação, e a empresa não tinha um procedimento escrito que exigisse essa revisão.
+
+No oitavo servidor continuava uma função antiga, fora de uso havia anos. Quando o mercado abriu, ela foi acionada por engano e começou a enviar ordens sem parar, sem reconhecer que os pedidos já tinham sido atendidos.
+
+## 97 avisos que ninguém leu como aviso
+
+Antes da abertura, o sistema enviou 97 e-mails internos que mencionavam um erro. Eles não tinham sido criados como alertas, e a equipe não agiu.
+
+Durante a crise, os técnicos removeram o código novo dos sete servidores que estavam corretos. A função antiga também existia neles. O problema aumentou.
+
+## O que faltava
+
+A SEC, reguladora do mercado americano, apontou que a Knight não tinha limites de capital, no nível da empresa, ligados a controles automáticos que interrompessem o envio de ordens. O monitoramento dependia de pessoas olhando uma tela. A empresa aceitou pagar US$ 12 milhões, sem admitir nem negar as conclusões do órgão.
+
+## O que isso ensina a quem tem empresa
+
+A lição não é "não use sistema". É que sistema sem limite apenas erra mais rápido.
+
+1. **O limite vem antes.** Quanto se aceita perder precisa estar definido antes de começar, não durante a crise.
+2. **A trava não depende de alguém olhando.** Se a proteção exige atenção humana no pior momento, ela é frágil.
+3. **Mudança precisa de segunda conferência.** Vale para software, conta bancária, contrato e alçada de pagamento.
+4. **Aviso sem dono não é aviso.** Todo alerta precisa de uma pessoa responsável e de uma ação combinada.
+
+Vale para uma corretora, para o caixa da empresa e para o patrimônio de quem a construiu. A pergunta é a mesma: se algo der errado às nove da manhã, o que para a perda antes das dez?
+
+> Conteúdo educativo. Não é recomendação de investimento.
+
+## Perguntas frequentes
+
+### O que causou a perda da Knight Capital?
+
+Um código antigo, ainda presente em um servidor que não foi atualizado, passou a enviar ordens sem reconhecer que os pedidos já tinham sido atendidos. Foram mais de 4 milhões de execuções em cerca de 45 minutos, segundo a SEC.
+
+### Automatizar decisões de investimento é seguro?
+
+Automação não elimina risco. Ela executa a regra com disciplina, inclusive quando a regra ou a instalação está errada. Por isso, limite de perda, trava automática e alguém responsável precisam existir antes de o sistema ser ligado.
+
+## Fontes
+
+- In the Matter of Knight Capital Americas LLC, Release No. 70694, U.S. Securities and Exchange Commission (SEC): https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf

@@ -1,0 +1,61 @@
+# Capital de giro: o que é, como calcular e quando financiar
+
+Entenda a necessidade de capital de giro, o ciclo financeiro da empresa e os sinais de que o problema não se resolve só com crédito.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/financas-empresariais/capital-de-giro/
+- Autor: Redação Maestro
+- Publicado em: 2026-11-29
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Capital de giro é o dinheiro que mantém a operação funcionando entre pagar fornecedores, salários e impostos e receber dos clientes. A necessidade é calculada pela diferença entre o ativo circulante operacional e o passivo circulante operacional.
+
+Capital de giro é o dinheiro que mantém a operação funcionando entre o momento em que a empresa paga (fornecedores, salários, impostos) e o momento em que recebe dos clientes.
+
+## O ciclo financeiro
+
+O ponto de partida é medir quanto tempo o dinheiro fica "preso" na operação:
+
+- **PME, prazo médio de estocagem**: dias entre comprar e vender o estoque.
+- **PMR, prazo médio de recebimento**: dias entre vender e receber.
+- **PMP, prazo médio de pagamento**: dias entre comprar e pagar o fornecedor.
+
+**Ciclo financeiro = PME + PMR − PMP.**
+
+Quanto maior o ciclo, mais dias a empresa precisa financiar a própria operação.
+
+## Necessidade de capital de giro (NCG)
+
+De forma simplificada:
+
+**NCG = ativo circulante operacional − passivo circulante operacional**
+
+O ativo operacional reúne principalmente contas a receber e estoques. O passivo operacional reúne fornecedores, salários e impostos a pagar. Se a NCG é positiva e cresce mais rápido que a geração de caixa, a empresa vai precisar de recursos para continuar crescendo.
+
+### Por que empresas lucrativas ficam sem caixa
+
+Crescer aumenta estoque e contas a receber antes de aumentar o caixa. Uma empresa pode vender mais, ter lucro contábil e, ainda assim, ficar sem dinheiro para pagar a folha.
+
+## Quando financiar e quando corrigir
+
+Financiar o capital de giro faz sentido quando o ciclo é saudável e o crédito só cobre um descasamento previsível, como a sazonalidade.
+
+Corrigir vem antes de financiar quando:
+
+- os prazos de recebimento aumentaram sem contrapartida nos prazos de pagamento;
+- o estoque cresce mais do que as vendas;
+- o crédito de curto prazo está sendo renovado só para pagar o anterior.
+
+Nesses casos, renegociar prazos, revisar a política comercial e reestruturar passivos costuma liberar caixa com menos custo. Para ver todas as modalidades lado a lado, consulte o [guia de crédito empresarial](https://maestrobusiness.com.br/financas-empresariais/credito-empresarial-guia/).
+
+## Perguntas frequentes
+
+### Como calcular a necessidade de capital de giro?
+
+Subtraia o passivo circulante operacional (fornecedores, salários e impostos a pagar) do ativo circulante operacional (contas a receber e estoques).
+
+### O que é ciclo financeiro?
+
+É o número de dias que a empresa financia a própria operação: prazo médio de estocagem mais prazo médio de recebimento, menos prazo médio de pagamento.

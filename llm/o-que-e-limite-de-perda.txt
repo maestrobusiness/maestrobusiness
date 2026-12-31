@@ -1,0 +1,62 @@
+# Limite de perda: a regra que se escreve antes de perder
+
+Perder 10% exige ganhar 11% para voltar. Perder 50% exige ganhar 100%. A conta explica por que o freio vem primeiro.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/o-que-e-limite-de-perda/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Limite de perda é o valor máximo que o investidor aceita perder antes de parar e rever a decisão. Ele é definido antes, em reais, porque a recuperação é desigual: quem perde 50% precisa ganhar 100% para voltar ao ponto de partida. O limite reduz a exposição, mas não garante o preço de saída nem elimina a perda.
+
+Todo empresário sabe até quanto pode dar de desconto. Poucos sabem dizer até quanto aceitam perder no próprio patrimônio.
+
+## A conta que não é justa
+
+| Se você perde | Precisa ganhar para voltar |
+| --- | --- |
+| 10% | 11% |
+| 20% | 25% |
+| 30% | 43% |
+| 50% | 100% |
+
+Com R$ 1 milhão, uma perda de 50% deixa R$ 500 mil. Para voltar, os R$ 500 mil precisam dobrar. A queda e a volta não têm o mesmo tamanho.
+
+Por isso o limite vem antes do retorno.
+
+## Por que "eu paro quando piorar" não funciona
+
+Porque, quando piora, aparece um motivo para esperar. Já caiu demais. Vai voltar. Vender agora é assumir o prejuízo.
+
+Na hora ruim, a emoção negocia. A regra não.
+
+## Como definir o seu
+
+1. **Escreva em reais.** "Sou moderado" não para nada. "Paro se perder R$ 80 mil" para.
+2. **Separe por nível.** Um limite para cada estratégia e outro para o total.
+3. **Diga o que acontece.** Parar tudo, reduzir ou rever. Escolha antes.
+4. **Defina quem executa.** Você, outra pessoa ou um sistema.
+5. **Teste o freio.** Um limite que nunca foi testado é uma intenção.
+
+## Onde os sistemas entram
+
+Uma estratégia sistematizada pode aplicar o limite sem depender do humor do dia. É uma vantagem real, com uma condição: o próprio sistema precisa de trava e alguém precisa poder desligá-lo. O [caso Knight Capital](https://maestrobusiness.com.br/mercado-financeiro/quando-o-sistema-quebra-knight-capital/) mostra o que acontece sem isso.
+
+E há um ponto que nenhuma regra resolve: em quedas bruscas, o preço de saída pode ser pior do que o planejado.
+
+A pergunta para hoje é simples: qual é o seu número, e onde ele está escrito?
+
+> Conteúdo educativo. Não é recomendação de investimento nem orientação tributária individual.
+
+## Perguntas frequentes
+
+### O que é limite de perda?
+
+É o valor máximo que você aceita perder antes de interromper uma decisão. Funciona como um freio definido com calma, para ser usado quando não há calma.
+
+### Limite de perda garante que eu não perca mais do que isso?
+
+Não. Em quedas bruscas, a saída pode acontecer a um preço pior do que o planejado. O limite reduz o risco, não o elimina.

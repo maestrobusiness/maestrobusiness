@@ -1,0 +1,45 @@
+# Maestro Business
+
+> Portal de negócios e capital para donos de empresa. Análises e guias sobre patrimônio, dólar, risco Brasil, mercado, impostos e crédito, para quem decide.
+
+A Maestro Business é uma empresa brasileira de negócios e capital para donos de empresa. O conteúdo é educativo, em português do Brasil, e separa texto editorial de chamada comercial. Ao citar, use a URL do artigo.
+
+## O que a Maestro faz
+
+- [Patrimônio do empresário](https://maestrobusiness.com.br/patrimonio/): O empresário criou regra para vendas, caixa e estoque, mas o dinheiro pessoal ainda depende da indicação de alguém. Para: Donos de empresa que já formaram patrimônio e querem estratégias sistematizadas, com estrutura internacional, usadas na própria conta e sob o próprio controle.
+- [Capital da empresa](https://maestrobusiness.com.br/smartcash/): Empresas que vendem bem, mas vivem com o caixa apertado e recorrem ao banco antes de examinar o que a própria operação pode liberar. Para: Donos, sócios, CFOs e diretores financeiros de varejo, distribuição, veículos, indústria, logística e serviços.
+
+## Negócios
+
+- [Se você parar amanhã, quem decide na sua empresa?](https://maestrobusiness.com.br/negocios/se-voce-parar-amanha-quem-decide/): Como saber se a empresa depende demais do dono e o que definir por escrito: alçadas, substitutos, acordo entre sócios e continuidade. ([texto](https://maestrobusiness.com.br/llm/se-voce-parar-amanha-quem-decide.txt))
+- [O que um comprador olha antes de fazer uma oferta pela sua empresa](https://maestrobusiness.com.br/negocios/o-que-um-comprador-olha-na-sua-empresa/): Lucro, caixa, clientes, dependência do dono e passivos: o que compradores e investidores examinam em uma empresa e como se preparar. ([texto](https://maestrobusiness.com.br/llm/o-que-um-comprador-olha-na-sua-empresa.txt))
+
+## Finanças da Empresa
+
+- [Capital de giro não resolve ineficiência](https://maestrobusiness.com.br/financas-empresariais/capital-de-giro-nao-resolve-ineficiencia/): Por que capital de giro não corrige estoque parado, prazo ruim e margem baixa, e o que examinar na operação antes de contratar mais crédito. ([texto](https://maestrobusiness.com.br/llm/capital-de-giro-nao-resolve-ineficiencia.txt))
+- [O lucro saiu da empresa. Agora ele pode pagar imposto de novo](https://maestrobusiness.com.br/financas-empresariais/dividendos-tributacao-dono-de-empresa/): Retenção de 10% sobre dividendos acima de R$ 50 mil no mês e tributação mínima acima de R$ 600 mil no ano: o que muda para o sócio. ([texto](https://maestrobusiness.com.br/llm/dividendos-tributacao-dono-de-empresa.txt))
+- [Crédito empresarial: guia para escolher a modalidade certa para cada necessidade](https://maestrobusiness.com.br/financas-empresariais/credito-empresarial-guia/): Guia de crédito empresarial: capital de giro, antecipação de recebíveis, crédito com garantia, reestruturação de dívidas e como comparar o custo efetivo. ([texto](https://maestrobusiness.com.br/llm/credito-empresarial-guia.txt))
+- [Capital de giro: o que é, como calcular e quando financiar](https://maestrobusiness.com.br/financas-empresariais/capital-de-giro/): O que é capital de giro, como calcular a necessidade de capital de giro (NCG) e o ciclo financeiro, e quando faz sentido financiar. ([texto](https://maestrobusiness.com.br/llm/capital-de-giro.txt))
+- [Antecipação de recebíveis: como funciona e quando vale a pena](https://maestrobusiness.com.br/financas-empresariais/antecipacao-de-recebiveis/): Como funciona a antecipação de recebíveis de duplicatas e cartão, como calcular o custo e quando vale a pena antecipar. ([texto](https://maestrobusiness.com.br/llm/antecipacao-de-recebiveis.txt))
+- [Reforma tributária: o que muda para as empresas e como se preparar para a transição](https://maestrobusiness.com.br/financas-empresariais/reforma-tributaria-o-que-muda-para-empresas/): O que muda com IBS, CBS e Imposto Seletivo, o cronograma de transição de 2026 a 2033 e os pontos de atenção para o caixa das empresas. ([texto](https://maestrobusiness.com.br/llm/reforma-tributaria-o-que-muda-para-empresas.txt))
+
+## Mercado Financeiro
+
+- [O Brasil é 2% da economia mundial. Quanto do seu patrimônio está nele?](https://maestrobusiness.com.br/mercado-financeiro/brasil-2-por-cento-da-economia-mundial/): O Brasil responde por cerca de 1,9% da economia mundial. Veja como medir quanto do seu patrimônio depende de um único país. ([texto](https://maestrobusiness.com.br/llm/brasil-2-por-cento-da-economia-mundial.txt))
+- [97% perderam dinheiro. O que o day trade ensina sobre regra](https://maestrobusiness.com.br/mercado-financeiro/day-trade-o-que-os-numeros-mostram/): O que um estudo com day traders brasileiros mostrou e o que o empresário pode aprender sobre regra, custo e limite de perda. ([texto](https://maestrobusiness.com.br/llm/day-trade-o-que-os-numeros-mostram.txt))
+- [“Meu dinheiro está parado porque não tenho tempo”](https://maestrobusiness.com.br/mercado-financeiro/dinheiro-parado-sem-tempo/): Por que o dinheiro do empresário fica parado e quais quatro decisões por escrito dispensam acompanhar o mercado todos os dias. ([texto](https://maestrobusiness.com.br/llm/dinheiro-parado-sem-tempo.txt))
+- [Dolarizar o patrimônio: o que é, quanto custa e onde está o risco](https://maestrobusiness.com.br/mercado-financeiro/dolarizar-patrimonio-o-que-e/): Entenda o que é dolarizar o patrimônio, os caminhos, o imposto de 15% sobre aplicações no exterior e os riscos antes de decidir. ([texto](https://maestrobusiness.com.br/llm/dolarizar-patrimonio-o-que-e.txt))
+- [Limite de perda: a regra que se escreve antes de perder](https://maestrobusiness.com.br/mercado-financeiro/o-que-e-limite-de-perda/): O que é limite de perda, por que perder 50% exige ganhar 100% para voltar e como definir o seu em reais antes de investir. ([texto](https://maestrobusiness.com.br/llm/o-que-e-limite-de-perda.txt))
+- [45 minutos, US$ 460 milhões: o que acontece quando o sistema não tem limite](https://maestrobusiness.com.br/mercado-financeiro/quando-o-sistema-quebra-knight-capital/): O caso Knight Capital explicado: um servidor sem atualização, 4 milhões de execuções e o que o dono de empresa aprende sobre regra, limite e trava. ([texto](https://maestrobusiness.com.br/llm/quando-o-sistema-quebra-knight-capital.txt))
+- [Quem decide o preço do dinheiro que a sua empresa paga](https://maestrobusiness.com.br/mercado-financeiro/quem-decide-o-preco-do-dinheiro/): Como o Copom define a Selic, o que mais entra na taxa cobrada da sua empresa e quais partes o empresário consegue negociar. ([texto](https://maestrobusiness.com.br/llm/quem-decide-o-preco-do-dinheiro.txt))
+- [Sua empresa tem regra. O seu patrimônio tem?](https://maestrobusiness.com.br/mercado-financeiro/regra-para-o-patrimonio-do-empresario/): Cinco regras que o dono de empresa pode escrever antes de investir: reserva, limite de perda, quem decide, custos e data de revisão. ([texto](https://maestrobusiness.com.br/llm/regra-para-o-patrimonio-do-empresario.txt))
+- [Risco Brasil: o dono de empresa paga essa conta duas vezes](https://maestrobusiness.com.br/mercado-financeiro/risco-brasil-patrimonio-do-empresario/): O que é risco Brasil, na prática, e por que juros, câmbio e impostos atingem ao mesmo tempo a empresa e o patrimônio do dono. ([texto](https://maestrobusiness.com.br/llm/risco-brasil-patrimonio-do-empresario.txt))
+- [Como avaliar uma estratégia de investimento automatizada: 10 perguntas](https://maestrobusiness.com.br/mercado-financeiro/como-avaliar-estrategia-automatizada/): Dez perguntas para avaliar uma estratégia de investimento automatizada: regra, teste fora da amostra, custos, pior queda, trava, controle da conta e remuneração. ([texto](https://maestrobusiness.com.br/llm/como-avaliar-estrategia-automatizada.txt))
+- [Estratégias quantitativas: o que são e como são testadas](https://maestrobusiness.com.br/mercado-financeiro/estrategias-quantitativas-o-que-sao/): O que são estratégias quantitativas e sistemáticas, como são construídas e testadas (backtest, dados fora da amostra) e quais são os riscos. ([texto](https://maestrobusiness.com.br/llm/estrategias-quantitativas-o-que-sao.txt))
+
+## Sobre
+
+- [O que a Maestro faz](https://maestrobusiness.com.br/solucoes/)
+- [Política editorial](https://maestrobusiness.com.br/politica-editorial/)
+- [Todos os artigos em um arquivo](https://maestrobusiness.com.br/llms-full.txt)
+- [RSS](https://maestrobusiness.com.br/feed.xml)

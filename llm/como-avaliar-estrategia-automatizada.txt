@@ -1,0 +1,59 @@
+# Como avaliar uma estratégia de investimento automatizada: 10 perguntas
+
+O que perguntar sobre teste, custo, controle e perda antes de ligar qualquer sistema na sua conta.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/como-avaliar-estrategia-automatizada/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-27
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Antes de usar uma estratégia automatizada, pergunte qual é a regra, como foi testada fora do período usado para criá-la, quais custos entraram na conta, qual foi a pior queda, onde está a trava de perda, quem controla a conta e como quem vende é remunerado. Promessa de retorno é motivo para parar.
+
+Um sistema automatizado pode trazer disciplina. Também pode repetir um erro com perfeição. A diferença aparece nas perguntas feitas antes de ligar.
+
+## Sobre a regra
+
+1. **Qual é a lógica, em português comum?** Quem oferece deve explicar por que a regra deveria funcionar e em que situação ela sofre.
+2. **O que faria vocês desligarem?** Uma estratégia sem critério de parada depende de esperança.
+
+## Sobre o teste
+
+3. **O resultado vem de simulação ou de conta real?** São coisas diferentes e precisam estar identificadas.
+4. **Houve teste em um período que não foi usado para criar a regra?** Sem isso, o sistema pode apenas ter decorado o passado.
+5. **Custos, deslizamento de preço e falhas de execução entraram na conta?**
+
+## Sobre a perda
+
+6. **Qual foi a pior queda e quanto tempo durou?** Pergunte antes de olhar o retorno.
+7. **Existe trava automática?** Veja em qual valor ela age e quem pode alterá-la.
+
+## Sobre controle e incentivo
+
+8. **A conta está no meu nome e sob meu controle?** Entenda quem consegue operar, sacar e desligar.
+9. **Quem é responsável por quê?** Licenciar um software é diferente de administrar recursos de terceiros, atividade que exige autorização. No Brasil, a CVM permite consultar os participantes registrados.
+10. **Como vocês são remunerados?** Ganham na venda, no volume operado ou no resultado? Cada modelo cria um incentivo.
+
+## Como usar as respostas
+
+Peça tudo por escrito. Compare com o limite de perda que você definiu antes. Se a resposta para a pergunta 6 for desconfortável, o tamanho da posição está errado ou a estratégia não é para você.
+
+Se alguém prometer retorno, a avaliação terminou.
+
+> Conteúdo educativo. Não é recomendação de investimento.
+
+## Perguntas frequentes
+
+### O que é uma estratégia de investimento automatizada?
+
+É um conjunto de regras de entrada, saída e tamanho de posição executado por software. O sistema segue o que foi programado, sem decidir pela emoção, mas também sem perceber sozinho que a regra deixou de funcionar.
+
+### Um bom backtest prova que a estratégia funciona?
+
+Não. O backtest mostra como a regra teria se comportado no passado. Ele pode estar ajustado demais aos dados. É preciso ver testes em períodos não usados na criação e operação com custos reais.
+
+### Qual é o principal sinal de alerta?
+
+Promessa de retorno, garantia ou ausência de risco. Também merecem cautela a falta de histórico de quedas e a exigência de entregar a senha ou a custódia do dinheiro.

@@ -1,0 +1,68 @@
+# 97% perderam dinheiro. O que o day trade ensina sobre regra
+
+Um estudo acompanhou brasileiros que insistiram por 300 dias. A maior lição não é sobre gráfico.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/day-trade-o-que-os-numeros-mostram/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Pesquisadores acompanharam brasileiros que começaram no day trade de índice futuro entre 2013 e 2015 e insistiram por ao menos 300 dias: 97% perderam dinheiro e só 0,4% ganhou mais do que um caixa de banco. O estudo não encontrou sinal de aprendizado com a prática. Repetir uma decisão não substitui regra testada, custo medido e limite de perda.
+
+De cada 100 pessoas que insistiram, 97 perderam dinheiro.
+
+O número é de um estudo de pesquisadores da USP e da FGV. Eles acompanharam quem começou no day trade de índice futuro no Brasil entre 2013 e 2015 e continuou por pelo menos 300 dias.
+
+Só 0,4% ganhou mais do que um caixa de banco.
+
+## O detalhe que quase ninguém comenta
+
+Os autores procuraram sinal de aprendizado. Não encontraram.
+
+Isso contraria o instinto do empresário. Na empresa, repetir ensina: a décima negociação é melhor do que a primeira. Nesse estudo, a prática não trouxe a mesma melhora.
+
+## Por que a experiência não bastou
+
+O estudo mede o resultado, não a causa de cada perda. Ainda assim, três problemas são conhecidos de quem opera no improviso:
+
+- **Resposta confusa.** Uma decisão ruim pode dar lucro, e uma boa pode dar prejuízo. O resultado do dia ensina a lição errada.
+- **Custo pequeno, repetido.** Taxa, imposto e diferença de preço somam a cada operação.
+- **Emoção no comando.** Depois da perda, vem a vontade de recuperar rápido.
+
+## Trading não é uma coisa só
+
+| | No improviso | Com regra |
+| --- | --- | --- |
+| Quando entra | Quando parece bom | Quando a condição escrita acontece |
+| Quanto arrisca | Depende do dia | Definido antes |
+| Quando para | Quando não aguenta mais | No limite combinado |
+| Como melhora | Memória | Registro e teste |
+
+A coluna da direita não garante lucro. Estratégias com regra também perdem, e um sistema mal feito [perde muito rápido](https://maestrobusiness.com.br/mercado-financeiro/quando-o-sistema-quebra-knight-capital/). A diferença é que dá para testar, medir e interromper.
+
+## A pergunta para o seu patrimônio
+
+Você provavelmente não faz day trade. Mas já comprou algo porque alguém comentou, segurou uma perda esperando voltar ou mudou tudo depois de uma notícia?
+
+É a coluna da esquerda, em câmera lenta.
+
+Antes da próxima decisão, escreva [o seu limite de perda](https://maestrobusiness.com.br/mercado-financeiro/o-que-e-limite-de-perda/). E, se alguém oferecer uma estratégia, leve [as dez perguntas](https://maestrobusiness.com.br/mercado-financeiro/como-avaliar-estrategia-automatizada/).
+
+> Conteúdo educativo. Não é recomendação de investimento.
+
+## Perguntas frequentes
+
+### Dá para viver de day trade?
+
+O estudo de Chague, De-Losso e Giovannetti concluiu que é praticamente impossível para a pessoa física. Entre os que insistiram por ao menos 300 dias no mercado futuro brasileiro, 97% perderam dinheiro.
+
+### Automatizar resolve o problema?
+
+Não por si só. Um sistema executa com disciplina, mas uma regra ruim automatizada perde com a mesma disciplina. É preciso testar, medir custos, definir limite de perda e poder desligar.
+
+## Fontes
+
+- Day trading for a living?, Fernando Chague, Rodrigo De-Losso e Bruno Giovannetti, FEA-USP e FGV: https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html

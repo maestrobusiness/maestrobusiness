@@ -1,0 +1,69 @@
+# Risco Brasil: o dono de empresa paga essa conta duas vezes
+
+Os juros foram de 2% a 13,75% em 17 meses. A mesma mudança mexe com a empresa e com o patrimônio.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/risco-brasil-patrimonio-do-empresario/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Risco Brasil é o quanto mudanças de juros, câmbio, impostos e regras do país podem afetar um negócio ou investimento. Entre março de 2021 e agosto de 2022, a Selic foi de 2% a 13,75% ao ano. O dono de empresa sente duas vezes: no crédito e nas vendas da empresa, e no valor do próprio patrimônio.
+
+Em março de 2021, a taxa básica de juros do Brasil era 2% ao ano. Em agosto de 2022, 13,75%.
+
+Dezessete meses. Menos do que o prazo de muito financiamento de máquina.
+
+## O que é risco Brasil
+
+No mercado, é o prêmio que o investidor cobra para colocar dinheiro aqui, e não em um país que considera mais seguro.
+
+Para o dono de empresa, é mais simples: é quando a regra muda depois que você já decidiu.
+
+## Três mudanças, com data
+
+| O que mudou | De | Para |
+| --- | --- | --- |
+| Selic, de março de 2021 a agosto de 2022 | 2% ao ano | 13,75% ao ano |
+| Dólar, do fim de 2014 ao fim de 2024 | R$ 2,66 | R$ 6,19 |
+| Dividendos acima de R$ 50 mil no mês, em 2026 | Sem retenção | 10% retidos na fonte |
+
+Nem toda mudança vai para o mesmo lado. O dólar fechou 2025 em R$ 5,50, abaixo do ano anterior. Risco não é só queda. É não saber o tamanho nem a direção do próximo movimento.
+
+## Por que o dono paga duas vezes
+
+**Na empresa.** Juro alto encarece o capital de giro, trava a venda parcelada e aperta a margem.
+
+**No patrimônio.** Imóvel, aplicação e o valor da própria empresa respondem ao mesmo país, na mesma hora.
+
+Quando a empresa mais precisa de socorro, o patrimônio que deveria socorrer pode estar valendo menos.
+
+## O que cabe a você decidir
+
+Você não controla a Selic, o câmbio nem a lei. Controla três coisas:
+
+1. **Quanto** do seu patrimônio [depende só do Brasil](https://maestrobusiness.com.br/mercado-financeiro/brasil-2-por-cento-da-economia-mundial/).
+2. **Qual reserva** separa a família de um ano ruim da empresa.
+3. **Que regra** será seguida quando o cenário mudar, escrita antes de ele mudar.
+
+O país vai mudar de novo. A dúvida é se a sua regra já existe quando isso acontecer.
+
+> Conteúdo educativo. Não é recomendação de investimento.
+
+## Perguntas frequentes
+
+### O que é risco Brasil?
+
+No mercado, é o prêmio que investidores cobram para aplicar no país em vez de em um lugar considerado mais seguro. Para o empresário, na prática, é o efeito de juros, câmbio, impostos e regras sobre a empresa e o patrimônio.
+
+### Dá para eliminar o risco Brasil?
+
+Não para quem vive e trabalha aqui. Dá para medir quanto do patrimônio depende do país e decidir, com regra, se esse percentual faz sentido.
+
+## Fontes
+
+- Taxa Selic, meta definida pelo Copom (série 432), Banco Central do Brasil: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2021&dataFinal=31/12/2022
+- Dólar comercial, venda (série 1), Banco Central do Brasil: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=15/12/2024&dataFinal=31/12/2025
+- Lei nº 15.270, de 26 de novembro de 2025, Presidência da República: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm

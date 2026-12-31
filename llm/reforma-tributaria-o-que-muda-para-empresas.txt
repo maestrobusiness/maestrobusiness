@@ -1,0 +1,58 @@
+# Reforma tributária: o que muda para as empresas e como se preparar para a transição
+
+IBS e CBS substituem cinco tributos sobre o consumo. A transição começou em 2026 e altera preço, crédito e caixa.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/financas-empresariais/reforma-tributaria-o-que-muda-para-empresas/
+- Autor: Redação Maestro
+- Publicado em: 2026-11-27
+- Atualizado em: 2026-11-30
+
+A reforma tributária do consumo, aprovada pela Emenda Constitucional 132/2023 e regulamentada pela Lei Complementar 214/2025, muda a forma como as empresas calculam, pagam e recuperam tributos sobre bens e serviços.
+
+## O que muda
+
+### Novos tributos
+
+- **CBS (Contribuição sobre Bens e Serviços)**, federal, substitui PIS e Cofins.
+- **IBS (Imposto sobre Bens e Serviços)**, de estados e municípios, substitui ICMS e ISS.
+- **Imposto Seletivo**, federal, incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente.
+
+### Não cumulatividade ampla
+
+O novo modelo prevê crédito amplo do tributo pago nas etapas anteriores. Na prática, a qualidade dos fornecedores e da documentação passa a pesar diretamente no custo final.
+
+## O cronograma de transição
+
+- **2026**: ano de teste, com alíquotas reduzidas de CBS e IBS destacadas no documento fiscal.
+- **2027**: a CBS entra em vigor de forma plena e PIS/Cofins deixam de existir.
+- **2029 a 2032**: ICMS e ISS são reduzidos gradualmente, enquanto o IBS aumenta.
+- **2033**: o novo sistema passa a valer integralmente.
+
+## Pontos de atenção para o caixa
+
+### Preço e margem
+
+A mudança de carga varia por setor. Empresas precisam revisar a formação de preço, sobretudo em contratos longos.
+
+### Recolhimento na liquidação
+
+O modelo prevê mecanismos de recolhimento no momento do pagamento (o chamado *split payment*). Isso muda o momento em que o caixa entra e o que fica disponível.
+
+### Saldos credores acumulados
+
+Créditos acumulados nos tributos antigos precisam de atenção durante a transição.
+
+## Como se preparar
+
+1. Mapear a carga atual por produto e por cliente.
+2. Simular cenários de preço e margem com as novas regras.
+3. Revisar contratos de longo prazo e cláusulas de reajuste.
+4. Avaliar o impacto do novo recolhimento no fluxo de caixa.
+
+> Este conteúdo é informativo e não substitui a análise de um profissional tributário para o caso específico da sua empresa.
+
+## Fontes
+
+- Emenda Constitucional nº 132, de 20 de dezembro de 2023, Planalto: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+- Lei Complementar nº 214, de 16 de janeiro de 2025, Planalto: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm

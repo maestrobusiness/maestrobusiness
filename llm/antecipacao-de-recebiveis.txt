@@ -1,0 +1,38 @@
+# Antecipação de recebíveis: como funciona e quando vale a pena
+
+Duplicatas e vendas no cartão podem virar caixa hoje. O custo e o efeito no fluxo de caixa futuro precisam entrar na conta.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/financas-empresariais/antecipacao-de-recebiveis/
+- Autor: Redação Maestro
+- Publicado em: 2026-11-28
+- Atualizado em: 2026-11-30
+
+Antecipar recebíveis é receber hoje, com desconto, um valor que a empresa só receberia no futuro por uma venda já realizada.
+
+## Os tipos mais comuns
+
+### Duplicatas e boletos
+
+Vendas a prazo para outras empresas geram duplicatas, que podem ser descontadas em bancos, fintechs ou fundos de recebíveis.
+
+### Vendas no cartão
+
+As vendas parceladas no cartão podem ser antecipadas junto à credenciadora ou a outras instituições, o que permite comparar propostas.
+
+## Como avaliar o custo
+
+O desconto costuma ser expresso em taxa ao mês sobre o prazo antecipado. Para comparar com outras fontes de recursos:
+
+1. converta o desconto para o **custo efetivo** do período, incluindo tarifas;
+2. compare com o custo do capital de giro tradicional e com o custo de **não** ter o caixa (multas, compras perdidas, descontos de fornecedor perdidos).
+
+## Quando vale a pena
+
+- Para cobrir um descasamento pontual e previsível.
+- Para aproveitar um desconto relevante na compra à vista de fornecedores.
+- Como alternativa mais barata a um crédito sem garantia.
+
+## Quando é sinal de alerta
+
+Se a empresa antecipa todo mês, de forma crescente, ela está consumindo hoje o caixa do mês seguinte. Esse padrão indica que o problema é de ciclo financeiro ou de margem, e não se resolve só com a antecipação. Veja como medir o ciclo no guia de [capital de giro](https://maestrobusiness.com.br/financas-empresariais/capital-de-giro/).

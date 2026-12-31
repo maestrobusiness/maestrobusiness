@@ -1,0 +1,64 @@
+# Capital de giro não resolve ineficiência
+
+Crédito compra tempo. Se a causa do aperto continua na operação, a empresa compra o mesmo tempo de novo, mais caro.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/financas-empresariais/capital-de-giro-nao-resolve-ineficiencia/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+Capital de giro cobre um intervalo entre pagar e receber. Quando o caixa aperta por estoque parado, prazo mal negociado, margem baixa ou custo que se repete, o crédito adia o problema e acrescenta parcela. Antes de contratar, a empresa deve medir quanto pode liberar da própria operação.
+
+O caixa apertou, o gerente ligou, o crédito saiu. A folha foi paga e o assunto morreu. Três meses depois, o caixa apertou de novo, agora com uma parcela a mais.
+
+O crédito fez o que promete: comprou tempo. Só que ninguém usou o tempo para corrigir a causa.
+
+## Intervalo ou vazamento?
+
+Todo aperto de caixa é um de dois problemas:
+
+- **Intervalo**: o dinheiro vai entrar, só que depois da conta. Tem tamanho e data para acabar.
+- **Vazamento**: a operação consome mais do que devolve. Não tem data para acabar.
+
+Capital de giro serve para intervalo. Usado em vazamento, vira custo fixo.
+
+## Onde o dinheiro costuma ficar preso
+
+- **Estoque sem giro**, comprado para aproveitar um desconto.
+- **Prazo dado ao cliente** maior que o prazo obtido do fornecedor.
+- **Margem por produto** que ninguém recalculou depois do último aumento de custo.
+- **Despesa recorrente** contratada para uma empresa que já mudou de tamanho.
+- **Tributos** apurados sem revisão da situação atual da empresa.
+- **Dívida antiga** renovada sem renegociar condições.
+
+## Um exemplo com números redondos
+
+Exemplo hipotético: uma empresa vende R$ 1 milhão por mês e recebe, em média, em 60 dias. São cerca de R$ 2 milhões na mão dos clientes. Reduzir o prazo médio para 50 dias liberaria perto de R$ 333 mil, uma única vez e sem parcela.
+
+Nem toda empresa consegue mudar o prazo. A conta mostra por que vale medir antes de pedir.
+
+## A ordem certa
+
+1. Projete o caixa de 13 semanas.
+2. Separe intervalo de vazamento.
+3. Calcule o que estoque, prazo, custo e dívida podem liberar.
+4. Só então defina quanto crédito falta, por quanto tempo e com qual margem ele será pago.
+
+Às vezes o crédito continua necessário. A diferença é que ele passa a ser uma decisão, não um reflexo.
+
+## Perguntas frequentes
+
+### Por que uma empresa que vende bem fica sem caixa?
+
+Porque vender não é receber. Crescimento aumenta estoque e contas a receber antes de aumentar o dinheiro em conta. Margem baixa, tributos e parcelas de dívida ampliam a diferença.
+
+### Quando vale a pena contratar capital de giro?
+
+Quando o intervalo é conhecido, tem data para acabar e a margem da operação cobre o custo total do crédito. Se a empresa precisa renovar a dívida para pagar a anterior, o problema é estrutural.
+
+### O que olhar antes de pedir crédito?
+
+Estoque sem giro, prazo de recebimento, prazo com fornecedores, margem por produto, despesas recorrentes, dívidas atuais e a situação tributária, com apoio do contador.

@@ -1,0 +1,61 @@
+# Quem decide o preço do dinheiro que a sua empresa paga
+
+Um comitê se reúne oito vezes por ano e mexe no custo de todo crédito do país. Mas a taxa do seu contrato tem outros autores.
+
+- Fonte: Maestro Business
+- URL para citar: https://maestrobusiness.com.br/mercado-financeiro/quem-decide-o-preco-do-dinheiro/
+- Autor: Redação Maestro
+- Publicado em: 2026-12-28
+- Atualizado em: 2026-12-28
+
+## Em resumo
+
+O Copom, formado pelo presidente e pelos diretores do Banco Central, define a meta da taxa Selic em oito reuniões por ano. A Selic é o ponto de partida do crédito. A taxa que a empresa paga soma risco, prazo, garantia, custos e margem de quem empresta.
+
+Oito vezes por ano, o presidente e os diretores do Banco Central se reúnem e decidem um número. Na manhã seguinte, o crédito do país inteiro passa a ser calculado a partir dele.
+
+Esse grupo é o Copom. O número é a meta da taxa Selic.
+
+## O que o comitê decide
+
+O Copom procura levar a inflação à meta, que é definida pelo Conselho Monetário Nacional. Juro mais alto encarece o crédito e esfria a demanda. Juro mais baixo faz o contrário.
+
+O dono de empresa não vota nessa reunião. Mas paga a decisão no capital de giro, no financiamento da máquina e no prazo que o fornecedor aceita dar.
+
+## O que o comitê não decide
+
+A Selic é o piso da conversa, não a taxa do seu contrato. Entre uma e outra entram:
+
+- **Risco**: a chance que o credor atribui a não receber.
+- **Prazo**: quanto mais longo, maior a incerteza.
+- **Garantia**: o que cobre a dívida se algo der errado.
+- **Custos e tributos** da operação.
+- **Margem** de quem empresta.
+
+Por isso duas empresas parecidas, no mesmo dia, podem receber taxas muito diferentes.
+
+## A parte que é sua
+
+Você não muda a Selic. Pode mudar o que vem depois dela:
+
+1. **Informação.** Balanço, extrato e projeção organizados reduzem a dúvida de quem analisa.
+2. **Concorrência.** Uma proposta é uma taxa. Três propostas são uma negociação.
+3. **Indexador.** Saiba se o contrato é prefixado ou acompanha o mercado.
+4. **Custo total.** Compare o Custo Efetivo Total, não a parcela.
+5. **Calendário.** Negociar antes do aperto é diferente de negociar com a folha vencendo.
+
+O preço do dinheiro começa em Brasília. Ele termina na mesa em que a sua empresa negocia.
+
+## Perguntas frequentes
+
+### O que é o Copom?
+
+É o Comitê de Política Monetária do Banco Central. Reúne o presidente e os diretores da instituição, aproximadamente a cada 45 dias, para definir a meta da taxa Selic.
+
+### Se a Selic cair, a taxa da minha empresa cai junto?
+
+Não automaticamente. Contratos pós-fixados tendem a acompanhar o indexador. Nos prefixados, a taxa contratada continua valendo até que a empresa renegocie ou quite a dívida.
+
+## Fontes
+
+- Monetary Policy Committee (Copom), Banco Central do Brasil: https://www.bcb.gov.br/en/monetarypolicy/committee
